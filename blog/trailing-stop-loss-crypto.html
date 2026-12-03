@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Trailing Stop Loss in Crypto (Why 2% Is Too Tight) | Bitcoin Daily</title>
+  <meta name="description" content="A trailing stop loss in crypto follows price and locks in profit. But Bitcoin swung 2% or more on 3 of 4 days last year. Here is how wide to set it." />
+  <link rel="canonical" href="https://bitcoin-daily.com/blog/trailing-stop-loss-crypto.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Trailing Stop Loss in Crypto (Why 2% Is Too Tight)" />
+  <meta property="og:description" content="Your 2% trailing stop is smaller than a normal Bitcoin day. I checked 365 of them." />
+  <meta property="og:url" content="https://bitcoin-daily.com/blog/trailing-stop-loss-crypto.html" />
+  <meta property="og:image" content="https://bitcoin-daily.com/assets/blog/trailing-stop-loss-crypto.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Trailing Stop Loss in Crypto (Why 2% Is Too Tight)" />
+  <meta name="twitter:description" content="Your 2% trailing stop is smaller than a normal Bitcoin day. I checked 365 of them." />
+  <meta name="twitter:image" content="https://bitcoin-daily.com/assets/blog/trailing-stop-loss-crypto.png" />
+  <link rel="stylesheet" href="/styles.css?v=2" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Trailing Stop Loss in Crypto (Why 2% Is Too Tight)",
+    "image": "https://bitcoin-daily.com/assets/blog/trailing-stop-loss-crypto.png",
+    "description": "A trailing stop loss in crypto follows price and locks in profit. But Bitcoin swung 2% or more on 3 of 4 days last year. Here is how wide to set it.",
+    "datePublished": "2026-12-03",
+    "dateModified": "2026-12-03",
+    "mainEntityOfPage": "https://bitcoin-daily.com/blog/trailing-stop-loss-crypto.html",
+    "author": { "@type": "Person", "@id": "https://joshmolnar.com/#person", "name": "Josh Molnar", "url": "https://joshmolnar.com/" },
+    "publisher": { "@id": "https://bitcoin-daily.com/#organization" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a trailing stop loss in crypto?", "acceptedAnswer": {"@type": "Answer", "text": "It is a stop that follows price by a set distance. When price moves in your favor the stop moves with it, and when price pulls back by that distance you are sold."}}, {"@type": "Question", "name": "What is a good trailing stop percentage for Bitcoin?", "acceptedAnswer": {"@type": "Answer", "text": "There is no magic percent. The trail has to be wider than the normal swing on your timeframe, and over the last year a typical Bitcoin day swung about 3% from high to low."}}, {"@type": "Question", "name": "Why does my trailing stop keep getting hit?", "acceptedAnswer": {"@type": "Answer", "text": "It is probably inside the normal daily wiggle. Bitcoin swung 2% or more from high to low on about 3 out of 4 days over the last year."}}, {"@type": "Question", "name": "Does a trailing stop guarantee my exit price?", "acceptedAnswer": {"@type": "Answer", "text": "No. On most exchanges a hit trailing stop fires a market order, so in a fast move you can be filled at a worse price than the stop level."}}, {"@type": "Question", "name": "Is a trailing stop better than a regular stop loss?", "acceptedAnswer": {"@type": "Answer", "text": "They do different jobs. A regular stop marks the price that proves your idea wrong, and a trailing stop helps you ride a trend after the trade has already moved your way."}}]}
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a646682a2f904c8b90a2f706d30c760f"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+  <header class="site">
+    <div class="wrap nav">
+      <a class="brand" href="/">Bitcoin <span>Daily</span></a>
+      <button class="menu-toggle" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">&#9776;</button>
+      <ul id="nav">
+        <li><a href="/cycle/">Cycle</a></li>
+        <li><a href="/charts/">Charts</a></li>
+        <li><a href="/blog/" class="active">Blog</a></li>
+        <li><a href="https://bitcoindaily.vip" rel="noopener">Community</a></li>
+        <li><a href="https://bitcoindaily.app" rel="noopener">Consulting</a></li>
+        <li><a href="https://joshmolnar.com/" rel="noopener">Founder</a></li>
+        <li><a class="cta" href="https://bitcoindaily.vip" rel="noopener">Join the Community</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="block" style="border-bottom:none">
+      <div class="wrap">
+        <article class="post">
+          <h1>Trailing Stop Loss in Crypto (Why 2% Is Too Tight)</h1>
+          <div class="meta">By <a href="https://joshmolnar.com/" rel="noopener">Josh Molnar</a> &middot; December 2026 &middot; 5 min read</div>
+
+          <figure class="post-hero">
+            <img src="/assets/blog/trailing-stop-loss-crypto.png" alt="Bitcoin price chart with daily candles showing the large swings between each day's high and low that can hit a tight trailing stop loss" />
+          </figure>
+<p>A <strong>trailing stop loss in crypto</strong> sounds like the perfect order. It follows price up, locks in profit, and sells for you if the market turns. Most traders set it at 1% or 2% because tight feels safe. Then they get kicked out of a winning trade on an ordinary afternoon and watch price run without them. I pulled a full year of Bitcoin daily data to find out why. The answer is one number, and it is bigger than most people guess.</p>
+
+<h2>What a trailing stop loss is</h2>
+<p>A normal stop loss sits at one price and never moves. A trailing stop moves with you. You pick a distance, say 5%, and the stop stays 5% under the highest price reached since you placed it. Price goes up, the stop climbs. Price goes down, the stop stays where it is. It never moves backward.</p>
+<p>Here is the picture. You buy Bitcoin at $50,000 with a 5% trailing stop. Your stop starts at $47,500. Price climbs to $60,000, so the stop climbs to $57,000. If price then falls back to $57,000, you are sold. You kept $7,000 of a $10,000 move without touching a button.</p>
+<p>For a short, it works the same way flipped upside down. The stop sits above price and follows it lower.</p>
+
+<h2>How a trailing stop loss works on a crypto exchange</h2>
+<p>Every exchange names the settings a little differently, but there are only three parts.</p>
+<ul>
+<li><strong>The trail distance.</strong> Some exchanges call it the callback rate. It is how far price has to pull back from its best point before you are sold. You set it as a percent or as a dollar amount.</li>
+<li><strong>The activation price.</strong> This one is optional on many exchanges. The trail only switches on after price reaches the level you choose.</li>
+<li><strong>The exit.</strong> When the stop is hit, most exchanges fire a market order. You get the next price available, and in a fast move that can be worse than the stop level you saw on the screen. I broke down that hidden cost in <a href="/blog/limit-order-vs-market-order-crypto.html">limit order vs market order</a>.</li>
+</ul>
+<p>So a trailing stop is a promise to sell. It is not a promise about the price you get.</p>
+
+<h2>Why a tight trailing stop loss fails on Bitcoin</h2>
+<p>Here is the number. I measured the gap between the high and the low of every Bitcoin day from December 2025 through the start of December 2026. That is 365 days.</p>
+<ul>
+<li>On 272 of those days, about 3 out of 4, Bitcoin swung 2% or more from its high to its low.</li>
+<li>On 175 days, about half, the swing was 3% or more.</li>
+<li>On 55 days, about 1 in 7, the swing was 5% or more.</li>
+</ul>
+<p>The typical day had a swing of about 3%. So a 2% trailing stop is smaller than a normal Bitcoin day. It is not guarding you against a reversal. It is a bet that Bitcoin will have an unusually calm day, every day, for as long as you hold the trade.</p>
+<p>The part that stings is the green days. Bitcoin closed higher than it opened on 177 of those days. On 123 of them, about 7 in 10, the swing from high to low was still 2% or more. Price finished up and a tight trail was still in range of getting hit.</p>
+<p>One honest caveat. Sometimes the low of the day comes before the high, and then the trail survives. So not every one of those days ends your trade. But you do not need every day to go wrong. You need one.</p>
+<p>That is the trap. The market did nothing unusual. The stop was sitting inside the normal wiggle.</p>
+
+<h2>How wide should a trailing stop loss be?</h2>
+<p>There is no magic percent, and anyone selling you one is guessing. There is a simple rule. The trail has to be wider than the normal wiggle of the thing you trade, on the timeframe you trade it.</p>
+<ol>
+<li><strong>Measure the wiggle first.</strong> Look at the last 20 to 30 candles on your timeframe. Note how far price usually travels from high to low inside one candle.</li>
+<li><strong>Set the trail wider than that.</strong> If a normal day swings 3%, a trail on a trade you plan to hold for days needs real room beyond 3%.</li>
+<li><strong>Shrink the position, not the stop.</strong> A wider stop does not have to mean a bigger loss. Buy less. I risk 1% of my account per trade, and the stop distance decides the size, never the other way around.</li>
+<li><strong>Start fixed, trail later.</strong> Open with a normal stop at the price that proves your idea wrong. I cover that in <a href="/blog/how-to-set-a-stop-loss-in-crypto.html">how to set a stop loss in crypto</a>. Switch the trail on only after the trade has moved your way.</li>
+</ol>
+
+<h2>The honest tradeoff of a trailing stop</h2>
+<p>A trailing stop never sells the top. By design, it hands back the trail distance from the best price, every single time. A wide trail gives back more on each trade and keeps you in the big moves. A tight trail gives back less on each trade and throws you out before the big moves happen. Nothing gives you both.</p>
+<p>It is also a tool built for one job, which is riding a trend without staring at the screen. In a choppy, sideways market, price keeps poking up and falling back, and a trail gets hit again and again. A fixed profit target often does that job better.</p>
+<p>Most traders obsess over where to get in. The exit decides how much you keep, which is the whole point of <a href="/blog/entries-vs-exits-in-trading.html">entries vs exits</a>. Before you place your next trailing stop, check one thing. Is it wider than a normal day? If it is not, you already know how the trade ends.</p>
+          <h2>Common questions</h2>
+          <h3>What is a trailing stop loss in crypto?</h3>
+          <p>It is a stop that follows price by a set distance. When price moves in your favor the stop moves with it, and when price pulls back by that distance you are sold.</p>
+          <h3>What is a good trailing stop percentage for Bitcoin?</h3>
+          <p>There is no magic percent. The trail has to be wider than the normal swing on your timeframe, and over the last year a typical Bitcoin day swung about 3% from high to low.</p>
+          <h3>Why does my trailing stop keep getting hit?</h3>
+          <p>It is probably inside the normal daily wiggle. Bitcoin swung 2% or more from high to low on about 3 out of 4 days over the last year.</p>
+          <h3>Does a trailing stop guarantee my exit price?</h3>
+          <p>No. On most exchanges a hit trailing stop fires a market order, so in a fast move you can be filled at a worse price than the stop level.</p>
+          <h3>Is a trailing stop better than a regular stop loss?</h3>
+          <p>They do different jobs. A regular stop marks the price that proves your idea wrong, and a trailing stop helps you ride a trend after the trade has already moved your way.</p>
+          <h2>Keep reading</h2>
+          <ul>
+            <li><a href="/blog/how-to-set-a-stop-loss-in-crypto.html">How to Set a Stop Loss in Crypto</a></li>
+            <li><a href="/blog/entries-vs-exits-in-trading.html">Entries vs Exits in Trading: Which One Makes You Money?</a></li>
+          </ul>
+          <p>We break down the market like this every day, free on <a href="https://www.instagram.com/bitcoin.daily/" rel="noopener">Instagram</a> and <a href="https://www.youtube.com/@BitcoinDailyTV" rel="noopener">YouTube</a>, and in depth inside the <a href="https://bitcoindaily.vip" rel="noopener">community</a>.</p>
+          <p><em>Education, not financial advice. Trading involves real risk.</em></p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap row">
+      <div>&copy; 2026 Bitcoin Daily &middot; Founded by <a href="https://joshmolnar.com/" rel="noopener">Josh Molnar</a></div>
+      <div><a href="/cycle/">Cycle</a> &middot; <a href="/charts/">Charts</a> &middot; <a href="/blog/">Blog</a> &middot; <a href="https://bitcoindaily.vip" rel="noopener">Community</a> &middot; <a href="mailto:info@bitcoin-daily.com">info@bitcoin-daily.com</a></div>
+    </div>
+  </footer>
+</body>
+</html>
