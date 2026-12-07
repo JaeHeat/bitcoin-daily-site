@@ -14,29 +14,26 @@
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="stylesheet" href="/styles.css?v=2" />
   <style>
-    /* keep the site nav visible while reading the embedded PDF */
-    header.site{position:sticky;top:0;z-index:30;background:#0b0e14;border-bottom:1px solid var(--line)}
-    .gd-backbar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:12px 16px;margin:16px 0 18px}
-    .gd-backbar .l{color:var(--muted);font-size:.9rem}
-    .gd-backbar a{color:var(--accent);font-weight:600}
-    .gd-crumb{color:var(--muted);font-size:.9rem;margin-bottom:14px}
-    .gd-crumb a{color:var(--muted)}
-    .gd-actions{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 22px}
-    .gd-frame{position:relative;width:100%;height:82vh;min-height:560px;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#0b0e14}
-    .gd-frame iframe{width:100%;height:100%;border:0;display:block}
-    .gd-fallback{color:var(--muted);font-size:.9rem;margin-top:10px}
-    .gd-explore{margin-top:40px}
-    .gd-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
-    .gd-card{display:block;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
-    .gd-card:hover{border-color:var(--muted);text-decoration:none}
-    .gd-card .t{color:var(--text);font-weight:600;font-size:1.05rem}
-    .gd-card .d{color:var(--muted);font-size:.9rem;margin-top:6px}
-    .gd-cta{background:linear-gradient(180deg,rgba(247,147,26,.10),transparent);border:1px solid var(--line);border-radius:var(--radius);padding:34px;text-align:center;margin-top:40px}
-    .gd-cta p{color:var(--muted);max-width:620px;margin:8px auto 20px}
-    .gd-index{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:8px}
-    .gd-grp{color:var(--accent);font-weight:600;letter-spacing:.5px;text-transform:uppercase;font-size:.8rem;margin:30px 0 4px}
-    @media(max-width:820px){.gd-grid,.gd-index{grid-template-columns:1fr}.gd-frame{height:70vh;min-height:420px}}
-  </style>
+header.site{position:sticky;top:0;z-index:30;background:#0b0e14}
+.reader{max-width:920px;margin:0 auto;padding:clamp(32px,7vw,76px) clamp(16px,4vw,36px) 64px}
+.reader article.post{max-width:none}
+.reader h1{max-width:21ch;font-size:clamp(2.2rem,6vw,4.1rem);line-height:1.02;letter-spacing:-.045em}
+.reader .lead{max-width:62ch;font-size:1.14rem;line-height:1.55;margin:18px 0}
+.reader .edition{text-transform:uppercase;color:var(--accent);font-weight:750;letter-spacing:.08em;font-size:.8rem}
+.reader .actions{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 30px}
+.reader .toc{display:flex;flex-wrap:wrap;gap:8px 16px;padding:16px;border:1px solid var(--line);border-radius:var(--radius)}
+.reader section{padding:10px 0 30px;border-bottom:1px solid var(--line);scroll-margin-top:95px}
+.reader article h2{font-size:clamp(1.45rem,4.4vw,2.1rem);line-height:1.13;margin:36px 0 13px;letter-spacing:-.02em}
+.reader article h2 em{font-style:normal;color:var(--accent)}
+.reader section p{max-width:70ch}
+.reader section .sub,.reader figcaption,.reader .minor{color:var(--muted)}
+.reader .table-region{max-width:100%;overflow-x:auto;margin:18px 0}
+.reader table{width:100%;border-collapse:collapse;font-size:.95rem}
+.reader th,.reader td{padding:10px 8px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.reader th{color:var(--accent)}
+.reader .more{margin-top:30px}
+@media(max-width:430px){.reader th,.reader td{padding:8px 5px;font-size:.83rem}.reader section{scroll-margin-top:78px}}
+</style>
   <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a646682a2f904c8b90a2f706d30c760f"}'></script><!-- End Cloudflare Web Analytics -->
 </head>
 <body>
@@ -55,13 +52,17 @@
       </ul>
     </div>
   </header>
-  <main id="main" style="max-width:780px;margin:5rem auto;padding:0 24px">
-    <p style="color:#f7931a;font-weight:700">Free guide · December 7, 2026</p><h1>Bitcoin Capitulation Playbook</h1><p>Four Bitcoin bear markets, the dated headlines from each selloff, and how to read the current accumulation window.</p>
-    <p><a class="btn btn-primary" style="display:inline-block;border-radius:8px;background:#f7931a;color:#101216;padding:14px 22px;font-weight:700" href="/guides/files/bitcoin-capitulation-playbook.pdf?v=20261207">Download the free PDF</a></p>
-    <h2>What’s inside</h2>
-    <ul><li>Four price paths aligned by days since each cycle peak</li>
-    <li>The dated headlines and the lows that followed</li><li>The December 5 low and Bitcoin Daily’s staged accumulation approach</li></ul>
-    <p><a href="/guides/">More free Bitcoin Daily guides</a></p></main>
+  <main id="main" class="reader">
+    <article class="post">
+      <p class="edition">Free guide · December 7, 2026</p>
+      <h1>Bitcoin Capitulation Playbook</h1>
+      <p class="lead">Four bear markets, the dated headlines behind each comparison, and where the December 5 low falls on the cycle clock.</p>
+      <div class="actions"><a class="btn primary" href="#overview">Read the playbook</a>
+      <a class="btn ghost" href="/guides/files/bitcoin-capitulation-playbook.pdf?v=20261207">Download the PDF</a></div>
+      <nav class="toc" aria-label="Playbook sections"><a href="#overview">Overview</a><a href="#2014-15">2014–15</a><a href="#2018">2018</a><a href="#2022">2022</a><a href="#2026">2026</a><a href="#how-long">Time to the lows</a><a href="#accumulation">Accumulation</a></nav>
+      <section id="overview"><h2>The comparison in one minute</h2><p class="sub">Four bear markets, the headlines that hit during the selloffs, and the timing behind the December 2026 bottom discussion.</p><figure><a aria-label="Open full-size chart" href="/assets/guides/bitcoin-capitulation-playbook/chart_7.png"><img alt="Four bear-market price paths aligned by days from the peak" decoding="async" height="670" loading="eager" src="/assets/guides/bitcoin-capitulation-playbook/chart_7.png" width="1560"/></a><figcaption>The price paths of all four bear markets, aligned by days since their peaks.</figcaption></figure><p>The three earlier bear markets bottomed 363, 376 and 410 days after their peaks. Bitcoin’s December 5 low came on day 425, 15 days after the latest of those three. It is the latest low in this study.</p><p>A late panic can fall inside a bottom window while the market is still moving lower. The timelines inside show how far apart the headlines and the lows actually were.</p></section><section id="2014-15"><h2>2014–15: <em>Exchange failures</em></h2><p class="sub">Mt. Gox failed early in the bear market. The Bitstamp breach hit much later.</p><figure><a aria-label="Open full-size chart" href="/assets/guides/bitcoin-capitulation-playbook/chart_3.png"><img alt="Mt. Gox bankruptcy, Bitstamp hack, and Bitcoin’s January 2015 low" decoding="async" height="610" loading="lazy" src="/assets/guides/bitcoin-capitulation-playbook/chart_3.png" width="1560"/></a><figcaption>Mt. Gox failed in February 2014. The Bitstamp breach came ten days before the January 2015 low.</figcaption></figure><p>Mt. Gox filed for bankruptcy protection in February 2014. Bitstamp says its operational wallets were compromised on January 4, 2015. Bitcoin fell to about <b>$152 on January 14</b>, ten calendar days after the breach and 410 days after the cycle peak.</p><h3>What the chart shows</h3><p>Two shocks to exchange trust landed at very different stages of the same decline. The Bitstamp breach is the late event used for the timing comparison.</p><p class="sources"><a href="https://www.sec.gov/Archives/edgar/data/1579346/000119312514190365/d721187ds1a.htm">Mt. Gox filing history</a> · <a href="https://blog.bitstamp.net/post/bitstamp-is-open-for-business-better-than-ever/">Bitstamp incident recap</a></p></section><section id="2018"><h2>2018: <em>A fork and an ICO crackdown</em></h2><p class="sub">A Bitcoin Cash chain split and SEC enforcement announcements followed one another by a day.</p><figure><a aria-label="Open full-size chart" href="/assets/guides/bitcoin-capitulation-playbook/chart_4.png"><img alt="Bitcoin Cash fork and ICO enforcement alongside the 2018 Bitcoin selloff" decoding="async" height="610" loading="lazy" src="/assets/guides/bitcoin-capitulation-playbook/chart_4.png" width="1560"/></a><figcaption>The Bitcoin Cash fork and SEC ICO settlements landed one day apart. BTC reached its low in December.</figcaption></figure><p>On November 15, the Bitcoin Cash fork split the BCH community into competing chains. On November 16, the SEC announced settlements with two ICO issuers. BTC kept falling and reached <b>$3,122 on December 15</b>, 30 days after the fork and 363 days after the cycle peak.</p><h3>What the chart shows</h3><p>The split occurred on Bitcoin Cash. The chart measures Bitcoin’s price during the wider selloff, with both headlines marked beside it.</p><p class="sources"><a href="https://www.circle.com/blog/bitcoin-cash-hard-fork-report-from-circle-research">Bitcoin Cash fork report</a> · <a href="https://www.sec.gov/newsroom/press-releases/2018-264">SEC ICO settlements</a></p></section><section id="2022"><h2>2022: <em>A rebound before FTX</em></h2><p class="sub">The first failures came months before the final low. A substantial rally fit in between.</p><figure><a aria-label="Open full-size chart" href="/assets/guides/bitcoin-capitulation-playbook/chart_5.png"><img alt="Terra/Luna, Three Arrows and FTX marked against Bitcoin’s 2022 price path" decoding="async" height="610" loading="lazy" src="/assets/guides/bitcoin-capitulation-playbook/chart_5.png" width="1560"/></a><figcaption>The 2022 summer rebound followed Terra/Luna and Three Arrows. FTX’s filing came ten days before the low.</figcaption></figure><p>Terra/Luna collapsed in May, and Three Arrows entered liquidation in June. Bitcoin later rallied more than 40% from its June low. FTX filed for bankruptcy on November 11. BTC reached <b>$15,479 on November 21</b>, ten days after the filing and 376 days after the cycle peak.</p><h3>What the chart shows</h3><p>A large bounce after the first wave of failures could coexist with a fresh cycle low months later. FTX is the late event used in the timing comparison.</p><p class="sources"><a href="https://www.chicagofed.org/publications/chicago-fed-letter/2023/479">Chicago Fed’s 2022 recap</a></p></section><section id="2026"><h2>2026: <em>Two separate shocks</em></h2><p class="sub">Binance’s October breach affected about $6.34 billion in assets. December brought a separate warning about cryptography.</p><figure><a aria-label="Open full-size chart" href="/assets/guides/bitcoin-capitulation-playbook/chart_6.png"><img alt="The October 29 Binance breach and December 2 cryptography warning marked on the price chart" decoding="async" height="610" loading="lazy" src="/assets/guides/bitcoin-capitulation-playbook/chart_6.png" width="1560"/></a><figcaption>The October Binance breach and December cryptography warning were separate events.</figcaption></figure><p>The October 29 hack was an exchange security incident. On December 2, technology companies backed a faster transition to post-quantum cryptography. In a December 5 update, OpenAI and Anthropic said their announced findings posed no immediate threat to the public.</p><p>Bitcoin hit <b>$40,769 on December 5</b> in the published perpetual snapshot, 425 days after the cycle peak. The dated low is the comparison point. The cycle is still in progress.</p><p class="sources"><a href="https://www.binance.com/en/square/post/384328127385979">Binance incident report</a> · <a href="https://openai.com/index/joint-statement-post-quantum-cryptography/">Cryptography warning</a> · <a href="https://openai.com/index/joint-statement-recent-advances-cryptography/">Research clarification</a></p></section><section id="how-long"><h2>How long until <em>the low?</em></h2><p class="sub">The most memorable headline and the lowest print came on different days in the completed cycles.</p><figure><a aria-label="Open full-size chart" href="/assets/guides/bitcoin-capitulation-playbook/chart_8.png"><img alt="Ten days in 2015, 30 in 2018 and ten in 2022 from the late headline to the bottom" decoding="async" height="580" loading="lazy" src="/assets/guides/bitcoin-capitulation-playbook/chart_8.png" width="1560"/></a><figcaption>Ten days in 2015, thirty in 2018, and ten in 2022 from the late headline to the final low.</figcaption></figure><div aria-label="Days from headline to low" class="table-region" role="region" tabindex="0"><table><thead><tr><th scope="col">Late headline</th><th scope="col">Day from peak</th><th scope="col">Low day</th><th scope="col">Gap</th></tr></thead><tbody><tr><td>Bitstamp breach</td><td>400</td><td>410</td><td>10 days</td></tr><tr><td>Bitcoin Cash fork</td><td>333</td><td>363</td><td>30 days</td></tr><tr><td>FTX bankruptcy</td><td>366</td><td>376</td><td>10 days</td></tr><tr><td>2026 cryptography warning</td><td>422</td><td>425 so far</td><td>3 days so far</td></tr></tbody></table></div><p class="minor">Days are calendar days from the cycle peak. These are selected episodes. Daily price paths use spot closes and low markers use wicks. Dates establish order, while the causes of a selloff can overlap.</p></section><section id="accumulation"><h2>How I’m approaching <em>this window</em></h2><p class="sub">My November timing was early. December 5 brought a deeper flush into my published $38K to $50K accumulation range.</p><figure><a aria-label="Open full-size chart" href="/assets/guides/bitcoin-capitulation-playbook/chart_9.png"><img alt="Saturday’s low inside the 38,000 to 50,000 dollar accumulation range" decoding="async" height="590" loading="lazy" src="/assets/guides/bitcoin-capitulation-playbook/chart_9.png" width="1560"/></a><figcaption>The December 5 low landed inside the published $38K–$50K accumulation range.</figcaption></figure><h3>Why I’m buying in stages</h3><ul><li>I’m treating $38K to $50K as a range for accumulation decisions. Each buy is one part of the plan.</li><li>I’m leaving capital available for another leg down. The earlier bears kept falling for up to a month after the late headline in these comparisons.</li><li>If the December 5 low breaks, I’ll reassess the new price structure and where it sits relative to the range.</li></ul><p class="minor">Chart snapshot through December 5, 2026. Saturday’s price label uses the published perpetual wick. The three completed cycle lows use BTC/USD spot.</p></section>
+      <p class="more"><a href="/guides/">More Bitcoin Daily guides</a></p>
+    </article></main>
   <footer class="site">
     <div class="wrap row">
       <div>&copy; 2026 Bitcoin Daily &middot; Founded by <a href="https://joshmolnar.com/" rel="noopener">Josh Molnar</a></div>
