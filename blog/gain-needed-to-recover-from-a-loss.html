@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>How Much Gain to Recover From a Loss? The Ugly Math | Bitcoin Daily</title>
+  <meta name="description" content="The gain needed to recover from a loss is always bigger than the loss. Lose 50% and you need 100% back. Here is the full table and what it means for risk." />
+  <link rel="canonical" href="https://bitcoin-daily.com/blog/gain-needed-to-recover-from-a-loss.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="How Much Gain to Recover From a Loss? The Ugly Math" />
+  <meta property="og:description" content="Lose 50% and a 50% gain only gets you to 75. The math of losing is rigged, and it is why I risk 1%." />
+  <meta property="og:url" content="https://bitcoin-daily.com/blog/gain-needed-to-recover-from-a-loss.html" />
+  <meta property="og:image" content="https://bitcoin-daily.com/assets/blog/gain-needed-to-recover-from-a-loss.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="How Much Gain to Recover From a Loss? The Ugly Math" />
+  <meta name="twitter:description" content="Lose 50% and a 50% gain only gets you to 75. The math of losing is rigged, and it is why I risk 1%." />
+  <meta name="twitter:image" content="https://bitcoin-daily.com/assets/blog/gain-needed-to-recover-from-a-loss.png" />
+  <link rel="stylesheet" href="/styles.css?v=2" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "How Much Gain to Recover From a Loss? The Ugly Math",
+    "image": "https://bitcoin-daily.com/assets/blog/gain-needed-to-recover-from-a-loss.png",
+    "description": "The gain needed to recover from a loss is always bigger than the loss. Lose 50% and you need 100% back. Here is the full table and what it means for risk.",
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08",
+    "mainEntityOfPage": "https://bitcoin-daily.com/blog/gain-needed-to-recover-from-a-loss.html",
+    "author": { "@type": "Person", "@id": "https://joshmolnar.com/#person", "name": "Josh Molnar", "url": "https://joshmolnar.com/" },
+    "publisher": { "@id": "https://bitcoin-daily.com/#organization" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much gain do you need to recover from a 50% loss?", "acceptedAnswer": {"@type": "Answer", "text": "You need a 100% gain. After losing half, you are earning on a smaller pile, so you have to double what is left to get back to where you started."}}, {"@type": "Question", "name": "What is the formula for the gain needed to recover from a loss?", "acceptedAnswer": {"@type": "Answer", "text": "Divide the loss by what is left. If you lose 20 and have 80 left, 20 divided by 80 is 25%, so a 20% loss needs a 25% gain."}}, {"@type": "Question", "name": "How much gain do you need to recover from a 20% loss?", "acceptedAnswer": {"@type": "Answer", "text": "You need a 25% gain. A 10% loss needs about 11%, and a 30% loss needs about 43%."}}, {"@type": "Question", "name": "If I win 10% and then lose 10%, am I back to even?", "acceptedAnswer": {"@type": "Answer", "text": "No. You are down 1%, and the order does not matter. The bigger the bet, the more each win and loss pair costs you."}}, {"@type": "Question", "name": "Why do traders risk only 1% per trade?", "acceptedAnswer": {"@type": "Answer", "text": "Because small losses are cheap to recover from. Ten losses in a row at 1% risk leaves you down about 10% and needing 11% back, while the same streak at 10% risk leaves you down about 65% and needing 187%."}}]}
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a646682a2f904c8b90a2f706d30c760f"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+  <header class="site">
+    <div class="wrap nav">
+      <a class="brand" href="/">Bitcoin <span>Daily</span></a>
+      <button class="menu-toggle" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">&#9776;</button>
+      <ul id="nav">
+        <li><a href="/cycle/">Cycle</a></li>
+        <li><a href="/charts/">Charts</a></li>
+        <li><a href="/blog/" class="active">Blog</a></li>
+        <li><a href="https://bitcoindaily.vip" rel="noopener">Community</a></li>
+        <li><a href="https://bitcoindaily.app" rel="noopener">Consulting</a></li>
+        <li><a href="https://joshmolnar.com/" rel="noopener">Founder</a></li>
+        <li><a class="cta" href="https://bitcoindaily.vip" rel="noopener">Join the Community</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="block" style="border-bottom:none">
+      <div class="wrap">
+        <article class="post">
+          <h1>How Much Gain to Recover From a Loss? The Ugly Math</h1>
+          <div class="meta">By <a href="https://joshmolnar.com/" rel="noopener">Josh Molnar</a> &middot; December 2026 &middot; 5 min read</div>
+
+          <figure class="post-hero">
+            <img src="/assets/blog/gain-needed-to-recover-from-a-loss.png" alt="Bitcoin price chart with key levels marked, illustrating how much gain is needed to recover from a loss in a trading account" />
+          </figure>
+<p>You lose 50% of your trading account. Then you make 50%. Most people would call that even. Check the balance and you are still down a quarter of your money. The gain needed to recover from a loss is never the same size as the loss, and that gap gets ugly much faster than people expect.</p>
+
+<p>I did not respect this math in my first year of trading. I blew up my account. Nobody had to teach it to me twice.</p>
+
+<h2>Why a 50% loss needs a 100% gain</h2>
+
+<p>Start with $1,000. Lose half and you have $500. Now make 50% on that $500. You gain $250 and sit at $750.</p>
+
+<p>The percent was the same both times. The money was not. Your loss was measured against $1,000. Your gain was measured against $500. After a loss you are climbing back with a smaller pile, so every percent you earn is worth fewer dollars than every percent you lost.</p>
+
+<p>To turn $500 back into $1,000 you have to double it. That is a 100% gain just to stand where you started.</p>
+
+<h2>The gain needed to recover from a loss, in one table</h2>
+
+<p>Here is the whole picture. The first number is how much you lost. The second is what you need to earn on what is left just to get back to even.</p>
+
+<ul>
+<li><strong>Lose 10%.</strong> You need 11%.</li>
+<li><strong>Lose 20%.</strong> You need 25%.</li>
+<li><strong>Lose 30%.</strong> You need 43%.</li>
+<li><strong>Lose 40%.</strong> You need 67%.</li>
+<li><strong>Lose 50%.</strong> You need 100%.</li>
+<li><strong>Lose 60%.</strong> You need 150%.</li>
+<li><strong>Lose 70%.</strong> You need 233%.</li>
+<li><strong>Lose 80%.</strong> You need 400%.</li>
+<li><strong>Lose 90%.</strong> You need 900%.</li>
+</ul>
+
+<p>Look at how the two columns pull apart. A 10% loss is almost free to fix. A 20% loss is annoying. Somewhere past 30% the hill turns into a wall. At 80% down you have to multiply your money by five, and you have to do it with the same skills that lost the 80%.</p>
+
+<p>The formula is simple if you want it. Divide the loss by what is left. Lose 20 and you have 80 left, and 20 divided by 80 is 25%.</p>
+
+<h2>How long the climb back really takes</h2>
+
+<p>Percentages hide the worst part, which is time.</p>
+
+<p>Say you are a truly good trader and you grow your account 20% a year, every year. Most professionals would love that record. Here is how long that trader needs to get back to even.</p>
+
+<ul>
+<li><strong>After a 20% loss.</strong> A little over 1 year.</li>
+<li><strong>After a 50% loss.</strong> Almost 4 years.</li>
+<li><strong>After an 80% loss.</strong> Almost 9 years.</li>
+</ul>
+
+<p>Nine years of excellent trading to get back to zero profit. This is why people who take a huge loss rarely grind their way back. They do the other thing. They raise their bet size to make it back faster, and that is the move that finishes the account. I wrote about that spiral in <a href="/blog/risk-of-ruin-trading.html">the math that ends trading accounts</a>.</p>
+
+<h2>Win one, lose one, and you are still down</h2>
+
+<p>Here is the part that surprises even traders with years on the screen. You do not need a crash to feel this math. It taxes you on every pair of trades.</p>
+
+<p>Win 10%, then lose 10%, and you are not even. You are down 1%. Flip the order and you get the same result. Now stretch that out. Take 20 trades, win 10 and lose 10, same size each way. Where you end up depends almost entirely on how big you bet.</p>
+
+<ul>
+<li><strong>Bet 1% a trade.</strong> You finish down about 0.1%. Basically even.</li>
+<li><strong>Bet 5% a trade.</strong> You finish down about 2.5%.</li>
+<li><strong>Bet 10% a trade.</strong> You finish down about 10%.</li>
+<li><strong>Bet 20% a trade.</strong> You finish down about 34%.</li>
+</ul>
+
+<p>Same trader. Same 10 wins and 10 losses. One of them is flat and one has lost a third of the account. The only thing that changed was the size of the bet.</p>
+
+<p>Big bets do not just make the swings bigger. They quietly charge you a fee on every round trip, and the fee grows much faster than the bet does.</p>
+
+<h2>What this math says about how much to risk</h2>
+
+<p>Every trader hits a bad run. Ten losses in a row sounds impossible. It is not. A trader who wins half the time will hit a streak that long about 1 time in 7 over 300 trades. I ran the numbers on <a href="/blog/losing-streak-in-trading.html">how long a normal losing streak runs</a> if you want to see them. So the honest question is what ten straight losses does to you.</p>
+
+<ul>
+<li><strong>Risking 1% a trade.</strong> You are down about 10%. You need 11% to recover.</li>
+<li><strong>Risking 2% a trade.</strong> You are down about 18%. You need 22%.</li>
+<li><strong>Risking 5% a trade.</strong> You are down about 40%. You need 67%.</li>
+<li><strong>Risking 10% a trade.</strong> You are down about 65%. You need 187%.</li>
+</ul>
+
+<p>The first trader had a bad month. The last trader needs to nearly triple what is left, and almost nobody does.</p>
+
+<p>This is the real reason I risk 1% a trade and cap every loss at that amount. It is not about being careful or timid. It is about staying on the top rows of that table, where a loss costs about what it looks like it costs. The full method for sizing each trade is in <a href="/blog/position-sizing-crypto.html">my guide to position sizing</a>.</p>
+
+<p>You cannot choose whether the next trade wins. You can choose which row of the table a bad month puts you on. Pick the row before the trade, because after the loss the math has already picked for you.</p>
+          <h2>Common questions</h2>
+          <h3>How much gain do you need to recover from a 50% loss?</h3>
+          <p>You need a 100% gain. After losing half, you are earning on a smaller pile, so you have to double what is left to get back to where you started.</p>
+          <h3>What is the formula for the gain needed to recover from a loss?</h3>
+          <p>Divide the loss by what is left. If you lose 20 and have 80 left, 20 divided by 80 is 25%, so a 20% loss needs a 25% gain.</p>
+          <h3>How much gain do you need to recover from a 20% loss?</h3>
+          <p>You need a 25% gain. A 10% loss needs about 11%, and a 30% loss needs about 43%.</p>
+          <h3>If I win 10% and then lose 10%, am I back to even?</h3>
+          <p>No. You are down 1%, and the order does not matter. The bigger the bet, the more each win and loss pair costs you.</p>
+          <h3>Why do traders risk only 1% per trade?</h3>
+          <p>Because small losses are cheap to recover from. Ten losses in a row at 1% risk leaves you down about 10% and needing 11% back, while the same streak at 10% risk leaves you down about 65% and needing 187%.</p>
+          <h2>Keep reading</h2>
+          <ul>
+            <li><a href="/blog/position-sizing-crypto.html">Position Sizing in Crypto: The 1% Rule That Protects Your Account</a></li>
+            <li><a href="/blog/risk-of-ruin-trading.html">Risk of Ruin in Trading: The Math That Ends Accounts</a></li>
+          </ul>
+          <p>We break down the market like this every day, free on <a href="https://www.instagram.com/bitcoin.daily/" rel="noopener">Instagram</a> and <a href="https://www.youtube.com/@BitcoinDailyTV" rel="noopener">YouTube</a>, and in depth inside the <a href="https://bitcoindaily.vip" rel="noopener">community</a>.</p>
+          <p><em>Education, not financial advice. Trading involves real risk.</em></p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap row">
+      <div>&copy; 2026 Bitcoin Daily &middot; Founded by <a href="https://joshmolnar.com/" rel="noopener">Josh Molnar</a></div>
+      <div><a href="/cycle/">Cycle</a> &middot; <a href="/charts/">Charts</a> &middot; <a href="/blog/">Blog</a> &middot; <a href="https://bitcoindaily.vip" rel="noopener">Community</a> &middot; <a href="mailto:info@bitcoin-daily.com">info@bitcoin-daily.com</a></div>
+    </div>
+  </footer>
+</body>
+</html>
