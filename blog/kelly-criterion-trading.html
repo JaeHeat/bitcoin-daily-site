@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Kelly Criterion in Trading: How Much to Bet | Bitcoin Daily</title>
+  <meta name="description" content="The Kelly criterion in trading tells you the bet size that grows money fastest. Here is the formula, and why betting double it wipes out your edge." />
+  <link rel="canonical" href="https://bitcoin-daily.com/blog/kelly-criterion-trading.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="The Kelly Criterion in Trading: How Much to Bet" />
+  <meta property="og:description" content="61 people got a coin rigged in their favor. 28% went broke anyway. They knew what to bet on. Nobody told them how much." />
+  <meta property="og:url" content="https://bitcoin-daily.com/blog/kelly-criterion-trading.html" />
+  <meta property="og:image" content="https://bitcoin-daily.com/assets/blog/kelly-criterion-trading.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="The Kelly Criterion in Trading: How Much to Bet" />
+  <meta name="twitter:description" content="61 people got a coin rigged in their favor. 28% went broke anyway. They knew what to bet on. Nobody told them how much." />
+  <meta name="twitter:image" content="https://bitcoin-daily.com/assets/blog/kelly-criterion-trading.png" />
+  <link rel="stylesheet" href="/styles.css?v=2" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "The Kelly Criterion in Trading: How Much to Bet",
+    "image": "https://bitcoin-daily.com/assets/blog/kelly-criterion-trading.png",
+    "description": "The Kelly criterion in trading tells you the bet size that grows money fastest. Here is the formula, and why betting double it wipes out your edge.",
+    "datePublished": "2026-12-09",
+    "dateModified": "2026-12-09",
+    "mainEntityOfPage": "https://bitcoin-daily.com/blog/kelly-criterion-trading.html",
+    "author": { "@type": "Person", "@id": "https://joshmolnar.com/#person", "name": "Josh Molnar", "url": "https://joshmolnar.com/" },
+    "publisher": { "@id": "https://bitcoin-daily.com/#organization" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the Kelly criterion in trading?", "acceptedAnswer": {"@type": "Answer", "text": "It is a formula that tells you the bet size that grows your money fastest when the odds are in your favor. Bet more than it says and your growth slows down, then turns into losses."}}, {"@type": "Question", "name": "What is the Kelly criterion formula for trading?", "acceptedAnswer": {"@type": "Answer", "text": "Take your loss rate, divide it by how many times bigger your average win is than your average loss, and subtract that from your win rate. Win half your trades with winners twice the size of losers and the answer is 25% of your account."}}, {"@type": "Question", "name": "What happens if you bet more than the Kelly criterion says?", "acceptedAnswer": {"@type": "Answer", "text": "Your growth drops, and at about double the Kelly bet it disappears. On a coin that wins 60% of the time, betting 40% of your pile every flip typically turns $100 into about $78 after 100 flips."}}, {"@type": "Question", "name": "Should traders use full Kelly or half Kelly?", "acceptedAnswer": {"@type": "Answer", "text": "Most bet far less than full Kelly. Half the Kelly bet keeps about three quarters of the growth, and the chance of seeing your account cut in half falls from about 1 in 2 to about 1 in 8."}}, {"@type": "Question", "name": "Why risk only 1% per trade if the Kelly criterion says more?", "acceptedAnswer": {"@type": "Answer", "text": "The formula assumes you know your true odds, and no trader does. If your real edge is smaller than your records show, the Kelly bet becomes an overbet, and overbetting costs far more than betting too small."}}]}
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a646682a2f904c8b90a2f706d30c760f"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+  <header class="site">
+    <div class="wrap nav">
+      <a class="brand" href="/">Bitcoin <span>Daily</span></a>
+      <button class="menu-toggle" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">&#9776;</button>
+      <ul id="nav">
+        <li><a href="/cycle/">Cycle</a></li>
+        <li><a href="/charts/">Charts</a></li>
+        <li><a href="/blog/" class="active">Blog</a></li>
+        <li><a href="https://bitcoindaily.vip" rel="noopener">Community</a></li>
+        <li><a href="https://bitcoindaily.app" rel="noopener">Consulting</a></li>
+        <li><a href="https://joshmolnar.com/" rel="noopener">Founder</a></li>
+        <li><a class="cta" href="https://bitcoindaily.vip" rel="noopener">Join the Community</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="block" style="border-bottom:none">
+      <div class="wrap">
+        <article class="post">
+          <h1>The Kelly Criterion in Trading: How Much to Bet</h1>
+          <div class="meta">By <a href="https://joshmolnar.com/" rel="noopener">Josh Molnar</a> &middot; December 2026 &middot; 5 min read</div>
+
+          <figure class="post-hero">
+            <img src="/assets/blog/kelly-criterion-trading.png" alt="Bitcoin price chart with key levels marked, used to illustrate bet sizing and the Kelly criterion in trading" />
+          </figure>
+<p>In 2016, two researchers named Victor Haghani and Richard Dewey handed 61 people $25 each and a coin that was rigged in their favor. The coin landed heads 60% of the time, and every player was told so. They had 30 minutes to bet on it as many times as they wanted, and they could walk out with up to $250. Most of the players were finance and economics students or young people working at finance firms.</p>
+
+<p>28% of them went broke. Only 21% reached the $250 cap.</p>
+
+<p>They knew which side to bet on. What nobody told them was how much to bet. There is a formula for that. It is called the Kelly criterion, and in trading it answers the one question most traders never ask.</p>
+
+<h2>What the Kelly criterion actually tells you</h2>
+
+<p>A scientist named John Kelly worked it out at Bell Labs in 1956. The idea is simple. If the odds are in your favor and you get to bet over and over, there is one bet size that grows your money the fastest. Bet less than that and you grow slower. Bet more than that and, strangely, you also grow slower.</p>
+
+<p>For a simple bet where you win or lose the same amount, the formula is your chance of winning minus your chance of losing. With the rigged coin that is 60 minus 40. The best bet is 20% of whatever you have, on every flip. On a $25 stake, that is $5 to start.</p>
+
+<p>Almost nobody in the room did that. Some bet tiny amounts and ran out of time. Some pushed in huge chunks and ran out of money.</p>
+
+<h2>What happens when you bet more than Kelly says</h2>
+
+<p>I ran the math on that same coin. Start with $100 and flip it 100 times, betting the same slice of your pile every flip. Here is where a typical player ends up.</p>
+
+<ul>
+<li><strong>Bet 5% each flip.</strong> About $240.</li>
+<li><strong>Bet 10% each flip.</strong> About $450.</li>
+<li><strong>Bet 20% each flip.</strong> About $750. This is the Kelly bet.</li>
+<li><strong>Bet 30% each flip.</strong> About $440.</li>
+<li><strong>Bet 40% each flip.</strong> About $78. You lost money on a winning coin.</li>
+<li><strong>Bet 60% each flip.</strong> About 2 cents.</li>
+</ul>
+
+<p>The coin never changed. It was a winning bet in every row. The only thing that changed was the size of the bet, and it took the same edge from seven times your money to nothing.</p>
+
+<p>The reason is the math of losing. A big loss needs an even bigger win to undo it, so oversized bets dig holes faster than the edge can fill them. I laid out that table in <a href="/blog/gain-needed-to-recover-from-a-loss.html">how much gain it takes to recover from a loss</a>.</p>
+
+<p>Now look at how lopsided the list is. Bet half of Kelly and you still keep about three quarters of the growth. Bet double Kelly and you keep none of it. Betting too small costs you a little. Betting too big costs you everything.</p>
+
+<h2>The Kelly criterion formula for trading</h2>
+
+<p>Trades are not coin flips where you win and lose the same amount. So traders use a slightly longer version. You need two numbers from your own records.</p>
+
+<ul>
+<li><strong>Your win rate.</strong> How often your trades win.</li>
+<li><strong>Your payoff.</strong> How many times bigger your average win is than your average loss.</li>
+</ul>
+
+<p>Take your loss rate and divide it by your payoff. Then subtract that from your win rate. What is left is the share of your account Kelly says to risk on each trade.</p>
+
+<p>Say you win half your trades and your winners are twice the size of your losers. Your loss rate is 50%. Divide by 2 and you get 25%. Subtract that from your 50% win rate and you get 25%. Kelly says risk a quarter of your account on every trade.</p>
+
+<p>Win only 40% of the time with winners three times the size of your losers, and the answer is 20%. If the answer comes out at zero or below, you have no edge, and the right bet is nothing.</p>
+
+<h2>Why I risk 1% when the Kelly criterion says far more</h2>
+
+<p>My journal shows a 70% win rate across 109 trades. If my winners and losers were the same size, the formula would tell me to risk 40% of my account per trade. I risk 1%. Here is why I ignore a formula I just told you is correct.</p>
+
+<p><strong>The formula assumes you know your real odds.</strong> The coin players were told 60%. Nobody tells a trader anything. All I have is a journal, and 109 trades is a record, not proof. I showed <a href="/blog/how-many-trades-to-prove-a-trading-strategy.html">how many trades it takes to prove a strategy</a>, and it is closer to 200 or 300. If my true edge is smaller than my journal says, then my Kelly bet is secretly an overbet. You saw what the overbet rows look like.</p>
+
+<p><strong>Even the perfect Kelly bet is a brutal ride.</strong> A player betting full Kelly has about a 1 in 2 chance of watching the account get cut in half at some point along the way. At half that size, it drops to about 1 in 8. Fastest growth and a ride you can sit through are two different things.</p>
+
+<p><strong>A coin stays 60% forever.</strong> A trading edge does not. Markets shift, and a bet sized for last year can be an overbet this year.</p>
+
+<p>So I do not treat Kelly as a target. I treat it as the edge of a cliff. It tells you the most you could ever justify betting if you knew everything, and you never know everything. The practical way to size a trade is in <a href="/blog/position-sizing-crypto.html">my guide to position sizing</a>.</p>
+
+<p>The players in that room had a sure winner in their hands and a third of them lost it all. Picking the right side was the easy part. It always is.</p>
+          <h2>Common questions</h2>
+          <h3>What is the Kelly criterion in trading?</h3>
+          <p>It is a formula that tells you the bet size that grows your money fastest when the odds are in your favor. Bet more than it says and your growth slows down, then turns into losses.</p>
+          <h3>What is the Kelly criterion formula for trading?</h3>
+          <p>Take your loss rate, divide it by how many times bigger your average win is than your average loss, and subtract that from your win rate. Win half your trades with winners twice the size of losers and the answer is 25% of your account.</p>
+          <h3>What happens if you bet more than the Kelly criterion says?</h3>
+          <p>Your growth drops, and at about double the Kelly bet it disappears. On a coin that wins 60% of the time, betting 40% of your pile every flip typically turns $100 into about $78 after 100 flips.</p>
+          <h3>Should traders use full Kelly or half Kelly?</h3>
+          <p>Most bet far less than full Kelly. Half the Kelly bet keeps about three quarters of the growth, and the chance of seeing your account cut in half falls from about 1 in 2 to about 1 in 8.</p>
+          <h3>Why risk only 1% per trade if the Kelly criterion says more?</h3>
+          <p>The formula assumes you know your true odds, and no trader does. If your real edge is smaller than your records show, the Kelly bet becomes an overbet, and overbetting costs far more than betting too small.</p>
+          <h2>Keep reading</h2>
+          <ul>
+            <li><a href="/blog/position-sizing-crypto.html">Position Sizing in Crypto: The 1% Rule That Protects Your Account</a></li>
+            <li><a href="/blog/gain-needed-to-recover-from-a-loss.html">How Much Gain to Recover From a Loss? The Ugly Math</a></li>
+          </ul>
+          <p>We break down the market like this every day, free on <a href="https://www.instagram.com/bitcoin.daily/" rel="noopener">Instagram</a> and <a href="https://www.youtube.com/@BitcoinDailyTV" rel="noopener">YouTube</a>, and in depth inside the <a href="https://bitcoindaily.vip" rel="noopener">community</a>.</p>
+          <p><em>Education, not financial advice. Trading involves real risk.</em></p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap row">
+      <div>&copy; 2026 Bitcoin Daily &middot; Founded by <a href="https://joshmolnar.com/" rel="noopener">Josh Molnar</a></div>
+      <div><a href="/cycle/">Cycle</a> &middot; <a href="/charts/">Charts</a> &middot; <a href="/blog/">Blog</a> &middot; <a href="https://bitcoindaily.vip" rel="noopener">Community</a> &middot; <a href="mailto:info@bitcoin-daily.com">info@bitcoin-daily.com</a></div>
+    </div>
+  </footer>
+</body>
+</html>
