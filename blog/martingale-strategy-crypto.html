@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Martingale Strategy in Crypto: Why Doubling Down Fails | Bitcoin Daily</title>
+  <meta name="description" content="The martingale strategy in crypto means doubling your bet after every loss. I ran the math. Six losses in a row ends it, and six in a row always shows up." />
+  <link rel="canonical" href="https://bitcoin-daily.com/blog/martingale-strategy-crypto.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Martingale Strategy in Crypto: Why Doubling Down Fails" />
+  <meta property="og:description" content="Double after every loss and you can never lose. That is the pitch. I ran it 20,000 times. Six bad trades in a row is all it takes." />
+  <meta property="og:url" content="https://bitcoin-daily.com/blog/martingale-strategy-crypto.html" />
+  <meta property="og:image" content="https://bitcoin-daily.com/assets/blog/martingale-strategy-crypto.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Martingale Strategy in Crypto: Why Doubling Down Fails" />
+  <meta name="twitter:description" content="Double after every loss and you can never lose. That is the pitch. I ran it 20,000 times. Six bad trades in a row is all it takes." />
+  <meta name="twitter:image" content="https://bitcoin-daily.com/assets/blog/martingale-strategy-crypto.png" />
+  <link rel="stylesheet" href="/styles.css?v=2" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Martingale Strategy in Crypto: Why Doubling Down Fails",
+    "image": "https://bitcoin-daily.com/assets/blog/martingale-strategy-crypto.png",
+    "description": "The martingale strategy in crypto means doubling your bet after every loss. I ran the math. Six losses in a row ends it, and six in a row always shows up.",
+    "datePublished": "2026-12-10",
+    "dateModified": "2026-12-10",
+    "mainEntityOfPage": "https://bitcoin-daily.com/blog/martingale-strategy-crypto.html",
+    "author": { "@type": "Person", "@id": "https://joshmolnar.com/#person", "name": "Josh Molnar", "url": "https://joshmolnar.com/" },
+    "publisher": { "@id": "https://bitcoin-daily.com/#organization" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the martingale strategy in crypto?", "acceptedAnswer": {"@type": "Answer", "text": "It means doubling your bet after every loss and going back to your starting size after a win. In crypto it often shows up as a bot that keeps buying more as price drops against you."}}, {"@type": "Question", "name": "Does the martingale strategy work in trading?", "acceptedAnswer": {"@type": "Answer", "text": "It works until a long losing run arrives. Starting at 1% of your account, six losses in a row cost 63% and leave you unable to place the next bet."}}, {"@type": "Question", "name": "How many losses in a row break a martingale?", "acceptedAnswer": {"@type": "Answer", "text": "Starting with a bet of 1% of your account, six. After six losses you have lost 63% and the next bet has to be 64%, which is more than you have left."}}, {"@type": "Question", "name": "Is a martingale bot safe?", "acceptedAnswer": {"@type": "Answer", "text": "No bot changes the math. Doubling does not improve the odds of any trade. It swaps many small losses for one giant loss, and the bot cannot tell you which day that loss comes."}}, {"@type": "Question", "name": "What is better than doubling down after a loss?", "acceptedAnswer": {"@type": "Answer", "text": "Risk the same small slice of your account on every trade. A six-trade losing streak at a flat 1% costs about 6% instead of 63%."}}]}
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a646682a2f904c8b90a2f706d30c760f"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+  <header class="site">
+    <div class="wrap nav">
+      <a class="brand" href="/">Bitcoin <span>Daily</span></a>
+      <button class="menu-toggle" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">&#9776;</button>
+      <ul id="nav">
+        <li><a href="/cycle/">Cycle</a></li>
+        <li><a href="/charts/">Charts</a></li>
+        <li><a href="/blog/" class="active">Blog</a></li>
+        <li><a href="https://bitcoindaily.vip" rel="noopener">Community</a></li>
+        <li><a href="https://bitcoindaily.app" rel="noopener">Consulting</a></li>
+        <li><a href="https://joshmolnar.com/" rel="noopener">Founder</a></li>
+        <li><a class="cta" href="https://bitcoindaily.vip" rel="noopener">Join the Community</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="block" style="border-bottom:none">
+      <div class="wrap">
+        <article class="post">
+          <h1>Martingale Strategy in Crypto: Why Doubling Down Fails</h1>
+          <div class="meta">By <a href="https://joshmolnar.com/" rel="noopener">Josh Molnar</a> &middot; December 2026 &middot; 5 min read</div>
+
+          <figure class="post-hero">
+            <img src="/assets/blog/martingale-strategy-crypto.png" alt="Bitcoin price chart with key levels marked, used to illustrate the martingale strategy in crypto and the risk of doubling down" />
+          </figure>
+<p>On August 18, 1913, a roulette wheel at the Monte Carlo Casino landed on black 26 times in a row. The odds of a run like that are about 1 in 67 million. As the streak grew, the crowd piled onto red, sure that red was due. They lost millions of francs.</p>
+
+<p>Now picture one player at that table with a simple plan. Bet 1 franc on red. Every time it loses, double the bet. By spin 27, that player needs to put down more than 67 million francs. The prize for finally being right is 1 franc.</p>
+
+<p>That plan has a name. It is the martingale strategy, and in crypto it is alive and well. Exchanges like Bybit and Pionex will even run it for you as a bot. So I ran the math to see how long it lasts.</p>
+
+<h2>What the martingale strategy is</h2>
+
+<p>The rule fits in one sentence. After every loss, double your next bet. After a win, go back to your starting size.</p>
+
+<p>The pitch is that you cannot lose. One win pays back every loss before it, plus a small profit. Lose $1, then $2, then $4, then win $8, and you are up $1. It works the same way no matter how long the losing run is.</p>
+
+<p>In crypto it usually wears one of two outfits.</p>
+
+<ul>
+<li><strong>Doubling after a losing trade.</strong> You lose a trade, so you take the next one at twice the size to win it back.</li>
+<li><strong>Adding to a losing position.</strong> Price drops against you, so you buy more, and then more again at each step down. This is what most martingale bots do.</li>
+</ul>
+
+<p>Both are the same idea. The more you lose, the more you bet.</p>
+
+<h2>The table that breaks the martingale strategy</h2>
+
+<p>Take a $100 account and start with a $1 bet. That is 1% of the account, which sounds as safe as it gets. Now watch a losing run.</p>
+
+<ul>
+<li><strong>Loss 1.</strong> You bet $1. Total lost is $1.</li>
+<li><strong>Loss 2.</strong> You bet $2. Total lost is $3.</li>
+<li><strong>Loss 3.</strong> You bet $4. Total lost is $7.</li>
+<li><strong>Loss 4.</strong> You bet $8. Total lost is $15.</li>
+<li><strong>Loss 5.</strong> You bet $16. Total lost is $31.</li>
+<li><strong>Loss 6.</strong> You bet $32. Total lost is $63.</li>
+</ul>
+
+<p>The next bet has to be $64. You have $37 left. The plan is over.</p>
+
+<p>Six losing trades took a 1% bettor down 63%. A trader who kept every bet at 1% would be down about 6% after the same six losses. And from $37, you need a gain of 170% just to see $100 again. I broke down that math in <a href="/blog/gain-needed-to-recover-from-a-loss.html">how much gain it takes to recover from a loss</a>.</p>
+
+<h2>How often do six losses in a row happen?</h2>
+
+<p>This is where the pitch falls apart. Six in a row sounds rare. On any one try, it is. Over a few hundred trades, it is close to a sure thing.</p>
+
+<p>I ran 20,000 pretend traders through this. Each one doubled after every loss and reset after every win. First I gave them a coin flip, winning half their trades.</p>
+
+<ul>
+<li><strong>After 100 trades.</strong> About 54% had hit the six-loss wall.</li>
+<li><strong>After 200 trades.</strong> About 80%.</li>
+<li><strong>After 500 trades.</strong> About 98%.</li>
+</ul>
+
+<p>Then I gave them a real edge. They won 70% of their trades, which is the win rate in my own journal. For a trader that good, six losses in a row is about a 1 in 1,400 shot on any given try.</p>
+
+<ul>
+<li><strong>After 200 trades.</strong> About 9% had hit the wall.</li>
+<li><strong>After 500 trades.</strong> About 23%.</li>
+<li><strong>After 1,000 trades.</strong> About 40%.</li>
+</ul>
+
+<p>I take about 18 trades a month. At that pace, 1,000 trades is under five years. So a trader with a strong edge who doubles down has roughly a 4 in 10 chance of losing most of the account inside five years. The same trader risking a flat 1% shrugs off the same streak. Long losing runs are normal even for winners, and I showed the numbers in <a href="/blog/losing-streak-in-trading.html">how many losses in a row is normal</a>.</p>
+
+<h2>Why the martingale strategy feels like it works</h2>
+
+<p>Here is the trap. Until the wall shows up, martingale looks perfect. Every losing run ends in a win. The account climbs in a smooth line with almost no dips. You can go months without a single losing week.</p>
+
+<p>That smooth line is the bill being pushed back. Doubling does not change the odds of any trade. A coin flip is still a coin flip. All it changes is when you pay. You trade lots of small losses for one giant loss, and the giant one comes on a day you did not pick.</p>
+
+<p>The crowd in Monte Carlo believed red was due. The wheel had no memory, and neither does the market. A coin that has lost six times is no more likely to win the seventh.</p>
+
+<h2>What to do instead of doubling down</h2>
+
+<p>The fix is boring. Risk the same small slice on every trade, win or lose. Your worst streak then costs you a few percent instead of the account. I laid out how to size it in <a href="/blog/position-sizing-crypto.html">my guide to position sizing</a>.</p>
+
+<p>If your system has an edge, flat bets let it show up over time. If it has no edge, doubling will not build one. It only hides the problem until the day it cannot.</p>
+
+<p>The player in Monte Carlo needed 67 million francs to win 1. Every martingale ends with the same trade. It is just a question of which day.</p>
+          <h2>Common questions</h2>
+          <h3>What is the martingale strategy in crypto?</h3>
+          <p>It means doubling your bet after every loss and going back to your starting size after a win. In crypto it often shows up as a bot that keeps buying more as price drops against you.</p>
+          <h3>Does the martingale strategy work in trading?</h3>
+          <p>It works until a long losing run arrives. Starting at 1% of your account, six losses in a row cost 63% and leave you unable to place the next bet.</p>
+          <h3>How many losses in a row break a martingale?</h3>
+          <p>Starting with a bet of 1% of your account, six. After six losses you have lost 63% and the next bet has to be 64%, which is more than you have left.</p>
+          <h3>Is a martingale bot safe?</h3>
+          <p>No bot changes the math. Doubling does not improve the odds of any trade. It swaps many small losses for one giant loss, and the bot cannot tell you which day that loss comes.</p>
+          <h3>What is better than doubling down after a loss?</h3>
+          <p>Risk the same small slice of your account on every trade. A six-trade losing streak at a flat 1% costs about 6% instead of 63%.</p>
+          <h2>Keep reading</h2>
+          <ul>
+            <li><a href="/blog/risk-of-ruin-trading.html">Risk of Ruin in Trading: The Math That Ends Accounts</a></li>
+            <li><a href="/blog/losing-streak-in-trading.html">Losing Streak in Trading: How Many Losses Is Normal?</a></li>
+          </ul>
+          <p>We break down the market like this every day, free on <a href="https://www.instagram.com/bitcoin.daily/" rel="noopener">Instagram</a> and <a href="https://www.youtube.com/@BitcoinDailyTV" rel="noopener">YouTube</a>, and in depth inside the <a href="https://bitcoindaily.vip" rel="noopener">community</a>.</p>
+          <p><em>Education, not financial advice. Trading involves real risk.</em></p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap row">
+      <div>&copy; 2026 Bitcoin Daily &middot; Founded by <a href="https://joshmolnar.com/" rel="noopener">Josh Molnar</a></div>
+      <div><a href="/cycle/">Cycle</a> &middot; <a href="/charts/">Charts</a> &middot; <a href="/blog/">Blog</a> &middot; <a href="https://bitcoindaily.vip" rel="noopener">Community</a> &middot; <a href="mailto:info@bitcoin-daily.com">info@bitcoin-daily.com</a></div>
+    </div>
+  </footer>
+</body>
+</html>
