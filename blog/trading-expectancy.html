@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Trading Expectancy: The One Number That Says If You Win | Bitcoin Daily</title>
+  <meta name="description" content="Trading expectancy is what your system makes per trade, on average. A 70% winner can lose money and a 35% winner can get paid. Here is the math." />
+  <link rel="canonical" href="https://bitcoin-daily.com/blog/trading-expectancy.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Trading Expectancy: The One Number That Says If You Win" />
+  <meta property="og:description" content="One trader wins 70% of the time and goes broke. Another wins 35% and gets paid. One number explains both, and most traders never work it out." />
+  <meta property="og:url" content="https://bitcoin-daily.com/blog/trading-expectancy.html" />
+  <meta property="og:image" content="https://bitcoin-daily.com/assets/blog/trading-expectancy.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Trading Expectancy: The One Number That Says If You Win" />
+  <meta name="twitter:description" content="One trader wins 70% of the time and goes broke. Another wins 35% and gets paid. One number explains both, and most traders never work it out." />
+  <meta name="twitter:image" content="https://bitcoin-daily.com/assets/blog/trading-expectancy.png" />
+  <link rel="stylesheet" href="/styles.css?v=2" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Trading Expectancy: The One Number That Says If You Win",
+    "image": "https://bitcoin-daily.com/assets/blog/trading-expectancy.png",
+    "description": "Trading expectancy is what your system makes per trade, on average. A 70% winner can lose money and a 35% winner can get paid. Here is the math.",
+    "datePublished": "2026-12-12",
+    "dateModified": "2026-12-12",
+    "mainEntityOfPage": "https://bitcoin-daily.com/blog/trading-expectancy.html",
+    "author": { "@type": "Person", "@id": "https://joshmolnar.com/#person", "name": "Josh Molnar", "url": "https://joshmolnar.com/" },
+    "publisher": { "@id": "https://bitcoin-daily.com/#organization" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is trading expectancy?", "acceptedAnswer": {"@type": "Answer", "text": "Trading expectancy is how much your system makes or loses per trade, on average, once wins and losses are counted together. Above zero means the system pays over time. Below zero means it costs you."}}, {"@type": "Question", "name": "How do you calculate trading expectancy?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply how often you win by your average win, multiply how often you lose by your average loss, then subtract the second number from the first. Use at least 50 to 100 closed trades and count fees."}}, {"@type": "Question", "name": "What is a good expectancy in trading?", "acceptedAnswer": {"@type": "Answer", "text": "Anything above zero after fees is a real edge. Making about a quarter of what you risk on each trade, for example $25 on $100 risked, is a solid number."}}, {"@type": "Question", "name": "Can a trader with a high win rate lose money?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A trader who wins 70% of the time with a $50 average win and a $150 average loss loses about $10 per trade. Win rate says how often you get paid, not how much."}}, {"@type": "Question", "name": "Can you be profitable with a 35% win rate?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. With a $300 average win and a $100 average loss, a 35% win rate makes about $40 per trade over a long run of trades."}}]}
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a646682a2f904c8b90a2f706d30c760f"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+  <header class="site">
+    <div class="wrap nav">
+      <a class="brand" href="/">Bitcoin <span>Daily</span></a>
+      <button class="menu-toggle" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">&#9776;</button>
+      <ul id="nav">
+        <li><a href="/cycle/">Cycle</a></li>
+        <li><a href="/charts/">Charts</a></li>
+        <li><a href="/blog/" class="active">Blog</a></li>
+        <li><a href="https://bitcoindaily.vip" rel="noopener">Community</a></li>
+        <li><a href="https://bitcoindaily.app" rel="noopener">Consulting</a></li>
+        <li><a href="https://joshmolnar.com/" rel="noopener">Founder</a></li>
+        <li><a class="cta" href="https://bitcoindaily.vip" rel="noopener">Join the Community</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="block" style="border-bottom:none">
+      <div class="wrap">
+        <article class="post">
+          <h1>Trading Expectancy: The One Number That Says If You Win</h1>
+          <div class="meta">By <a href="https://joshmolnar.com/" rel="noopener">Josh Molnar</a> &middot; December 2026 &middot; 5 min read</div>
+
+          <figure class="post-hero">
+            <img src="/assets/blog/trading-expectancy.png" alt="Bitcoin price chart with key levels marked, the kind of chart a trader reviews when working out trading expectancy from past trades" />
+          </figure>
+<p>Two traders sit down with the same account. One wins 70% of the trades. The other wins 35%. A year later, one of them is broke and the other is getting paid.</p>
+
+<p>It is not the one you would bet on. The number that decides it is called trading expectancy, and most traders have never worked theirs out. It takes about five minutes and a list of your old trades.</p>
+
+<h2>What trading expectancy means</h2>
+
+<p>Trading expectancy is how much your system makes or loses per trade, on average, once you count the wins and the losses together.</p>
+
+<p>Picture a vending machine. Every time you press the button, it costs you something or pays you something. Expectancy is what one press is worth after thousands of presses. If the answer is above zero, you keep pressing. If it is below zero, no amount of discipline will save you.</p>
+
+<p>Your win rate only tells you how often the machine pays. It says nothing about how much. I covered that trap in <a href="/blog/what-is-a-good-win-rate-in-trading.html">what a good win rate really is</a>.</p>
+
+<h2>The trading expectancy formula, in plain steps</h2>
+
+<p>You need three numbers from your own trades. How often you win, how much you make on an average win, and how much you give back on an average loss.</p>
+
+<ol>
+<li>Multiply how often you win by your average win.</li>
+<li>Multiply how often you lose by your average loss.</li>
+<li>Subtract the second number from the first.</li>
+</ol>
+
+<p>What is left is your expectancy. It is the dollars you should expect per trade over a long run of trades.</p>
+
+<h2>The 70% trader who loses and the 35% trader who wins</h2>
+
+<p>Now run the two traders through it.</p>
+
+<ul>
+<li><strong>Trader A</strong> wins 70% of the time. The average win is $50. The average loss is $150, because this trader takes profit fast and lets losers run.</li>
+<li><strong>Trader B</strong> wins 35% of the time. The average win is $300. The average loss is $100.</li>
+</ul>
+
+<p>Trader A makes $35 from the wins and gives back $45 on the losses. That is minus $10 per trade. Over 100 trades, Trader A is down $1,000 while being right 70 times.</p>
+
+<p>Trader B makes $105 from the wins and gives back $65 on the losses. That is plus $40 per trade. Over 100 trades, Trader B is up $4,000 while being wrong 65 times.</p>
+
+<p>Trader A feels like a genius most days. Trader B feels like a fool most days. The account does not care how either of them feels.</p>
+
+<p>I know Trader A well. In my first year of trading my win rate was higher than it is now, and I lost money. I was right most of the time and I was paying for it.</p>
+
+<h2>Why a good expectancy can still look broken</h2>
+
+<p>Here is the part that makes people quit a working system. Expectancy is an average over many trades. It promises nothing about the next 20.</p>
+
+<p>I worked out the odds for both traders. After 20 trades, Trader B is down or flat about 1 time in 4, even though the system is a winner. After 20 trades, Trader A is in profit about 1 time in 4, even though the system is a loser.</p>
+
+<p>So a month in, the bad system can look good and the good system can look bad. That is how a losing habit gets rewarded and a winning one gets thrown away.</p>
+
+<p>Give it time and the truth shows up. After 200 trades, Trader B is behind about 1 time in 1,000. After 100 trades, Trader A is in profit only about 1 time in 9. I went deeper on how many trades it takes to trust a result in <a href="/blog/how-many-trades-to-prove-a-trading-strategy.html">the coin flip test</a>.</p>
+
+<h2>How to calculate your own trading expectancy</h2>
+
+<p>You can do this tonight.</p>
+
+<ol>
+<li>Pull your last 50 to 100 closed trades. Fewer than that and the answer is mostly luck.</li>
+<li>Count the winners and divide by the total. That is how often you win.</li>
+<li>Add up all the money from the winners and divide by the number of winners. That is your average win.</li>
+<li>Do the same for the losers. That is your average loss.</li>
+<li>Run the three steps from above.</li>
+</ol>
+
+<p>Then do one more thing most people skip. Take out your single best trade and run it again. If the number goes from positive to negative, you do not have a system yet. You have one lucky trade.</p>
+
+<p>Use the money that really hit your account, after fees. A system that makes $4 per trade before costs and pays $6 per trade in costs is a system that loses $2 per trade. I showed how often that happens in <a href="/blog/crypto-trading-fees.html">why a winning system can still lose to fees</a>.</p>
+
+<h2>What a good trading expectancy looks like</h2>
+
+<p>Dollars are hard to compare, because a $40 edge means something different on a $500 account than on a $50,000 one. So measure it against what you risk.</p>
+
+<p>If you risk $100 per trade and your expectancy is $25, you make a quarter of your risk every time you press the button. That is a real edge. Anything above zero after fees is worth protecting. Anything below zero is worth stopping today.</p>
+
+<p>There are only three ways to raise the number. Win more often, make more when you win, or lose less when you lose. The third one is the easiest to control, which is why I risk 1% of my account on every trade and my biggest loss is capped at that amount.</p>
+
+<p>Most traders spend years hunting for a better entry. Very few spend five minutes finding out what one trade is worth. Work out your trading expectancy before you take the next one. If you are scared to look, that already tells you something.</p>
+          <h2>Common questions</h2>
+          <h3>What is trading expectancy?</h3>
+          <p>Trading expectancy is how much your system makes or loses per trade, on average, once wins and losses are counted together. Above zero means the system pays over time. Below zero means it costs you.</p>
+          <h3>How do you calculate trading expectancy?</h3>
+          <p>Multiply how often you win by your average win, multiply how often you lose by your average loss, then subtract the second number from the first. Use at least 50 to 100 closed trades and count fees.</p>
+          <h3>What is a good expectancy in trading?</h3>
+          <p>Anything above zero after fees is a real edge. Making about a quarter of what you risk on each trade, for example $25 on $100 risked, is a solid number.</p>
+          <h3>Can a trader with a high win rate lose money?</h3>
+          <p>Yes. A trader who wins 70% of the time with a $50 average win and a $150 average loss loses about $10 per trade. Win rate says how often you get paid, not how much.</p>
+          <h3>Can you be profitable with a 35% win rate?</h3>
+          <p>Yes. With a $300 average win and a $100 average loss, a 35% win rate makes about $40 per trade over a long run of trades.</p>
+          <h2>Keep reading</h2>
+          <ul>
+            <li><a href="/blog/what-is-a-good-win-rate-in-trading.html">What Is a Good Win Rate in Crypto Trading?</a></li>
+            <li><a href="/blog/how-many-trades-to-prove-a-trading-strategy.html">How Many Trades to Prove a Strategy? The Coin Flip Test</a></li>
+          </ul>
+          <p>We break down the market like this every day, free on <a href="https://www.instagram.com/bitcoin.daily/" rel="noopener">Instagram</a> and <a href="https://www.youtube.com/@BitcoinDailyTV" rel="noopener">YouTube</a>, and in depth inside the <a href="https://bitcoindaily.vip" rel="noopener">community</a>.</p>
+          <p><em>Education, not financial advice. Trading involves real risk.</em></p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap row">
+      <div>&copy; 2026 Bitcoin Daily &middot; Founded by <a href="https://joshmolnar.com/" rel="noopener">Josh Molnar</a></div>
+      <div><a href="/cycle/">Cycle</a> &middot; <a href="/charts/">Charts</a> &middot; <a href="/blog/">Blog</a> &middot; <a href="https://bitcoindaily.vip" rel="noopener">Community</a> &middot; <a href="mailto:info@bitcoin-daily.com">info@bitcoin-daily.com</a></div>
+    </div>
+  </footer>
+</body>
+</html>
