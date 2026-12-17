@@ -15,7 +15,8 @@
   <meta name="twitter:title" content="Bitcoin Runs on a Clock: The Research" />
   <meta name="twitter:description" content="The amplitude is dying; the clock is not. A causal study of Bitcoin's 15-year cycle, with pre-registered predictions." />
   <meta name="twitter:image" content="https://bitcoin-daily.com/assets/bitcoin-daily-pfp.png" />
-  <link rel="stylesheet" href="/styles.css?v=2" />
+  <link rel="stylesheet" href="/styles.css?v=3" />
+  <script defer src="/assets/newsletter.js"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -107,6 +108,22 @@
         <p style="color:var(--muted,#8a93a5);font-size:.95rem">Bitcoin Daily publishes free daily market analysis on <a href="https://www.instagram.com/bitcoin.daily/" rel="noopener">Instagram</a> and <a href="https://www.youtube.com/@BitcoinDailyTV" rel="noopener">YouTube</a>. Nothing here is financial advice.</p>
       </div>
     </section>
+  <div class="wrap newsletter-end" id="newsletter">
+    <form method="post" name="newsletter" data-netlify="true" data-netlify-honeypot="company">
+      <div>
+        <label for="newsletter-email">Get free Bitcoin research in your inbox</label>
+        <input type="hidden" name="source" value="research">
+        <input hidden name="company" autocomplete="off" tabindex="-1">
+        <div class="fields">
+          <input type="email" id="newsletter-email" name="email" autocomplete="email"
+                 placeholder="you@example.com" required pattern=".+@.+[.].+" maxlength="254">
+          <button class="btn primary" type="submit">Subscribe free</button>
+        </div>
+        <small>By subscribing, you agree to receive market analysis and guides by email from Bitcoin Daily.</small>
+      </div>
+      <div role="status" tabindex="-1"></div>
+    </form>
+  </div>
   </main>
 
   <footer class="site">

@@ -14,7 +14,8 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Bitcoin Daily: Data-Driven Bitcoin Analysis by Josh Molnar" />
   <meta name="twitter:image" content="https://bitcoin-daily.com/assets/bitcoin-daily-pfp.png" />
-  <link rel="stylesheet" href="/styles.css?v=2" />
+  <link rel="stylesheet" href="/styles.css?v=3" />
+  <script defer src="/assets/newsletter.js"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -84,10 +85,26 @@
         <div>
           <div class="eyebrow">Est. 2017 &middot; 500K+ community &middot; Data-driven</div>
           <h1>Learn Bitcoin. Trade with a plan.</h1>
-          <p class="lead"><strong>Bitcoin Daily</strong> is one of the largest Bitcoin communities online. Data-driven market analysis, real trading education, and research that backtests the theories everyone else just repeats. At it since 2017. Education over hype, always.</p>
-          <div class="actions">
-            <a class="btn primary" href="https://bitcoindaily.vip" rel="noopener">Join the Community</a>
-            <a class="btn ghost" href="/blog/">Read the Blog</a>
+          <p class="lead">We test Bitcoin market theories against historical data and explain what the charts mean for your trading plan.</p>
+          <div class="newsletter-inline" id="newsletter">
+            <form method="post" name="newsletter" data-netlify="true" data-netlify-honeypot="company">
+              <div>
+                <label for="newsletter-email">Get free Bitcoin research in your inbox</label>
+                <input type="hidden" name="source" value="home">
+                <input hidden name="company" autocomplete="off" tabindex="-1">
+                <div class="fields">
+                  <input type="email" id="newsletter-email" name="email" autocomplete="email"
+                         placeholder="you@example.com" required pattern=".+@.+[.].+" maxlength="254">
+                  <button class="btn primary" type="submit">Subscribe free</button>
+                </div>
+                <small>By subscribing, you agree to receive market analysis and guides by email from Bitcoin Daily.</small>
+              </div>
+              <div role="status" tabindex="-1"></div>
+            </form>
+          </div>
+          <div class="actions newsletter-links">
+            <a href="https://bitcoindaily.vip" rel="noopener">Join the Community</a>
+            <a href="/blog/">Read the Blog</a>
           </div>
         </div>
         <img class="headshot pfp" src="/assets/bitcoin-daily-pfp.png" alt="Josh Molnar, founder of Bitcoin Daily" width="760" height="859" fetchpriority="high" />

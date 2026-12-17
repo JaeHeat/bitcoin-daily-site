@@ -10,7 +10,8 @@
   <meta property="og:title" content="Bitcoin Daily Blog: Crypto Education &amp; Market Analysis" />
   <meta property="og:description" content="Trading education and market thinking from the Bitcoin Daily team, the best of our Instagram breakdowns and YouTube analysis, in writing." />
   <meta property="og:url" content="https://bitcoin-daily.com/blog/" />
-  <link rel="stylesheet" href="/styles.css?v=2" />
+  <link rel="stylesheet" href="/styles.css?v=3" />
+  <script defer src="/assets/newsletter.js"></script>
   <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a646682a2f904c8b90a2f706d30c760f"}'></script><!-- End Cloudflare Web Analytics -->
 </head>
 <body>
@@ -36,6 +37,22 @@
         <div class="eyebrow">Blog</div>
         <h1>Education &amp; market thinking</h1>
         <p class="lead">The best of our daily Instagram breakdowns and YouTube analysis, repurposed into evergreen, readable posts. Filter by topic or search below.</p>
+        <div class="newsletter-inline" id="newsletter">
+          <form method="post" name="newsletter" data-netlify="true" data-netlify-honeypot="company">
+            <div>
+              <label for="newsletter-email">Get free Bitcoin research in your inbox</label>
+              <input type="hidden" name="source" value="blog">
+              <input hidden name="company" autocomplete="off" tabindex="-1">
+              <div class="fields">
+                <input type="email" id="newsletter-email" name="email" autocomplete="email"
+                       placeholder="you@example.com" required pattern=".+@.+[.].+" maxlength="254">
+                <button class="btn primary" type="submit">Subscribe free</button>
+              </div>
+              <small>By subscribing, you agree to receive market analysis and guides by email from Bitcoin Daily.</small>
+            </div>
+            <div role="status" tabindex="-1"></div>
+          </form>
+        </div>
       </div>
     </section>
 
