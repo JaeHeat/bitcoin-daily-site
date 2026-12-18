@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Isolated vs Cross Margin in Crypto: Which Is Safer? | Bitcoin Daily</title>
+  <meta name="description" content="Isolated vs cross margin, explained with one real week of Bitcoin prices. One setting lost $500. The other put the whole account on the table." />
+  <link rel="canonical" href="https://bitcoin-daily.com/blog/isolated-vs-cross-margin-crypto.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Isolated vs Cross Margin in Crypto: Which Is Safer?" />
+  <meta property="og:description" content="Same trade. Same week. One margin setting lost $500 and the other bet the whole account. Most traders never picked which one they are using." />
+  <meta property="og:url" content="https://bitcoin-daily.com/blog/isolated-vs-cross-margin-crypto.html" />
+  <meta property="og:image" content="https://bitcoin-daily.com/assets/blog/isolated-vs-cross-margin-crypto.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Isolated vs Cross Margin in Crypto: Which Is Safer?" />
+  <meta name="twitter:description" content="Same trade. Same week. One margin setting lost $500 and the other bet the whole account. Most traders never picked which one they are using." />
+  <meta name="twitter:image" content="https://bitcoin-daily.com/assets/blog/isolated-vs-cross-margin-crypto.png" />
+  <link rel="stylesheet" href="/styles.css?v=2" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Isolated vs Cross Margin in Crypto: Which Is Safer?",
+    "image": "https://bitcoin-daily.com/assets/blog/isolated-vs-cross-margin-crypto.png",
+    "description": "Isolated vs cross margin, explained with one real week of Bitcoin prices. One setting lost $500. The other put the whole account on the table.",
+    "datePublished": "2026-12-18",
+    "dateModified": "2026-12-18",
+    "mainEntityOfPage": "https://bitcoin-daily.com/blog/isolated-vs-cross-margin-crypto.html",
+    "author": { "@type": "Person", "@id": "https://joshmolnar.com/#person", "name": "Josh Molnar", "url": "https://joshmolnar.com/" },
+    "publisher": { "@id": "https://bitcoin-daily.com/#organization" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the difference between isolated and cross margin?", "acceptedAnswer": {"@type": "Answer", "text": "Isolated margin sets a fixed deposit for one trade, and that deposit is all the trade can lose. Cross margin uses your whole account balance to back every open trade."}}, {"@type": "Question", "name": "Is isolated margin safer than cross margin?", "acceptedAnswer": {"@type": "Answer", "text": "For most traders, yes, because it puts a ceiling on what one trade can lose. It is not safe on its own. Repeated liquidations still drain an account, so a stop loss and a small trade size matter more."}}, {"@type": "Question", "name": "Can you lose your whole account with cross margin?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. In cross mode your full balance backs your trades, so one oversized trade or one trade that goes badly wrong can drain everything, including money behind your other trades."}}, {"@type": "Question", "name": "Should beginners use isolated or cross margin?", "acceptedAnswer": {"@type": "Answer", "text": "Isolated is the better default for newer traders. If you forget a stop or price jumps past your exit, the loss stops at the deposit you chose for that trade."}}, {"@type": "Question", "name": "Does margin mode matter if I use a stop loss?", "acceptedAnswer": {"@type": "Answer", "text": "Much less. If your stop sits closer than your liquidation price and you risk a small fixed amount, the loss is the same in either mode because your stop closes the trade before the exchange does."}}]}
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a646682a2f904c8b90a2f706d30c760f"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+  <header class="site">
+    <div class="wrap nav">
+      <a class="brand" href="/">Bitcoin <span>Daily</span></a>
+      <button class="menu-toggle" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">&#9776;</button>
+      <ul id="nav">
+        <li><a href="/cycle/">Cycle</a></li>
+        <li><a href="/charts/">Charts</a></li>
+        <li><a href="/blog/" class="active">Blog</a></li>
+        <li><a href="https://bitcoindaily.vip" rel="noopener">Community</a></li>
+        <li><a href="https://bitcoindaily.app" rel="noopener">Consulting</a></li>
+        <li><a href="https://joshmolnar.com/" rel="noopener">Founder</a></li>
+        <li><a class="cta" href="https://bitcoindaily.vip" rel="noopener">Join the Community</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="block" style="border-bottom:none">
+      <div class="wrap">
+        <article class="post">
+          <h1>Isolated vs Cross Margin in Crypto: Which Is Safer?</h1>
+          <div class="meta">By <a href="https://joshmolnar.com/" rel="noopener">Josh Molnar</a> &middot; December 2026 &middot; 5 min read</div>
+
+          <figure class="post-hero">
+            <img src="/assets/blog/isolated-vs-cross-margin-crypto.png" alt="Bitcoin daily price chart from December 18, 2026 showing the fall from about $47,300 to $42,400 this week, the move used to compare isolated vs cross margin" />
+          </figure>
+<p>There is a small switch on every crypto futures screen that most traders never touch. It decides how much of your account one bad trade is allowed to take. On some big exchanges it comes already set for you, and the setting it starts on is the one that puts everything you own behind every trade.</p>
+
+<p>That switch is <strong>isolated vs cross margin</strong>. Every guide tells you isolated is the safe one and cross is the dangerous one. I ran both through one real week of Bitcoin prices, and the answer is not that clean.</p>
+
+<h2>What isolated margin and cross margin actually mean</h2>
+
+<p>When you trade with borrowed money, the exchange wants a deposit from you first. That deposit is called margin. If the trade loses enough to eat the deposit, the exchange closes the trade for you. That forced close is called a liquidation, and I covered how it works in <a href="/blog/crypto-liquidation-explained.html">crypto liquidation explained</a>.</p>
+
+<p>The two modes answer one question. How big is the deposit?</p>
+
+<ul>
+<li><strong>Isolated margin.</strong> You pick a fixed amount for this one trade. That amount is all the trade can lose. The rest of your account sits behind a wall.</li>
+<li><strong>Cross margin.</strong> There is no wall. Your whole account balance backs every open trade. A losing trade keeps pulling from your balance to stay alive.</li>
+</ul>
+
+<p>Bybit, one of the biggest exchanges, starts new accounts in cross mode. So a lot of traders are using cross without ever having chosen it.</p>
+
+<h2>Isolated vs cross margin in one real week</h2>
+
+<p>Bitcoin opened this week near $47,300. By Wednesday it had traded down near $42,400. That is a fall of about 10% in three days. As I write this it has bounced back to about $44,000.</p>
+
+<p>Now picture a trader with a $5,000 account who bet on price going up at Monday&rsquo;s open. They put down $500 and borrowed ten times that, so the trade was worth $5,000. Here is what each mode did with the exact same trade.</p>
+
+<ul>
+<li><strong>Isolated.</strong> A 10% fall on a $5,000 trade is a $500 loss. That is the whole deposit. The exchange closed the trade near the low and the $500 was gone. The other $4,500 was never touched. Then price bounced without them.</li>
+<li><strong>Cross.</strong> The same trade was down about $515 at the low. The account covered it, so nothing was closed. After the bounce the trade is down about $350 and still open.</li>
+</ul>
+
+<p>This week, the &ldquo;dangerous&rdquo; mode lost less money than the &ldquo;safe&rdquo; one. This is why so many traders fall in love with cross margin. It lets a trade breathe.</p>
+
+<h2>Why cross margin can wipe out the whole account</h2>
+
+<p>Here is the catch. Cross margin did not make that trade safer. It made the stop wider, and it used your entire account to pay for it.</p>
+
+<p>The $500 trade survived because it was small next to the account. Most people do not use cross that way. With the whole balance backing the trade, the screen lets you open something much bigger.</p>
+
+<p>Same trader, same $5,000, same Monday. This time they use the full account at ten times. The trade is worth $50,000. A 10% fall on $50,000 is a $5,000 loss. That is the entire account, gone by Wednesday, with nothing left to catch the bounce.</p>
+
+<p>It gets worse with more than one trade open. In cross mode all your trades share one pot, so one bad trade can drain it and drag the good ones down too.</p>
+
+<p>In isolated mode the worst case is written down before you click. In cross mode the worst case is everything. I walked through how fast borrowed money cuts both ways in <a href="/blog/crypto-leverage-trading-explained.html">crypto leverage trading explained</a>.</p>
+
+<h2>Is isolated margin safer than cross margin?</h2>
+
+<p>For most people, yes. But not for the reason the guides give you.</p>
+
+<p>Isolated margin is not safe. It only puts a ceiling on the damage. If your ceiling is $500 on a $5,000 account, every liquidation costs you 10% of everything you have. Do that five times and half the account is gone. The wall worked every time and you still went broke.</p>
+
+<p>The real problem in both examples was never the switch. The exchange was deciding when to close the trade. A liquidation is the most expensive exit there is. You lose the full deposit on the exchange&rsquo;s terms.</p>
+
+<h2>What actually protects your account</h2>
+
+<p>Two things do the real work, and neither one is a margin mode.</p>
+
+<ol>
+<li><strong>A stop loss you place yourself.</strong> You choose the price where you are wrong and you get out there, long before the exchange gets a say. If your stop sits closer than your liquidation price, the forced close never happens.</li>
+<li><strong>A trade size built from that stop.</strong> I risk 1% of my account on a trade. On a $5,000 account that is $50, not $500. My biggest loss in my journal is capped at exactly that one unit of risk. The steps are in <a href="/blog/position-sizing-crypto.html">position sizing in crypto</a>.</li>
+</ol>
+
+<p>Run this week again with those two rules. The trader loses $50 on the way down in either mode. Isolated or cross, the result is the same, because the stop made the decision and not the exchange.</p>
+
+<p>So here is how I think about the switch. Isolated is the seat belt for the day you forget your stop or price jumps straight past your exit. Cross is for traders who already size small. If you are not sure, choose isolated. The ceiling costs you nothing.</p>
+
+<p>Bitcoin does not need a disaster to move 10%. It did it in three days this week. You can see how big its normal swings run on the <a href="/charts/volatility/">live Bitcoin volatility chart</a>.</p>
+
+<h2>The takeaway</h2>
+
+<p>Isolated vs cross margin is a real choice, and isolated is the better default. But the switch only decides how much the exchange can take when it closes you. A stop loss and a small trade size decide whether it ever gets the chance.</p>
+          <h2>Common questions</h2>
+          <h3>What is the difference between isolated and cross margin?</h3>
+          <p>Isolated margin sets a fixed deposit for one trade, and that deposit is all the trade can lose. Cross margin uses your whole account balance to back every open trade.</p>
+          <h3>Is isolated margin safer than cross margin?</h3>
+          <p>For most traders, yes, because it puts a ceiling on what one trade can lose. It is not safe on its own. Repeated liquidations still drain an account, so a stop loss and a small trade size matter more.</p>
+          <h3>Can you lose your whole account with cross margin?</h3>
+          <p>Yes. In cross mode your full balance backs your trades, so one oversized trade or one trade that goes badly wrong can drain everything, including money behind your other trades.</p>
+          <h3>Should beginners use isolated or cross margin?</h3>
+          <p>Isolated is the better default for newer traders. If you forget a stop or price jumps past your exit, the loss stops at the deposit you chose for that trade.</p>
+          <h3>Does margin mode matter if I use a stop loss?</h3>
+          <p>Much less. If your stop sits closer than your liquidation price and you risk a small fixed amount, the loss is the same in either mode because your stop closes the trade before the exchange does.</p>
+          <h2>Keep reading</h2>
+          <ul>
+            <li><a href="/blog/crypto-leverage-trading-explained.html">Crypto Leverage Trading, Explained (Why Most Get Wrecked)</a></li>
+            <li><a href="/blog/crypto-liquidation-explained.html">Crypto Liquidation Explained: What 272,000 Traders Missed</a></li>
+          </ul>
+          <p>We break down the market like this every day, free on <a href="https://www.instagram.com/bitcoin.daily/" rel="noopener">Instagram</a> and <a href="https://www.youtube.com/@BitcoinDailyTV" rel="noopener">YouTube</a>, and in depth inside the <a href="https://bitcoindaily.vip" rel="noopener">community</a>.</p>
+          <p><em>Education, not financial advice. Trading involves real risk.</em></p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap row">
+      <div>&copy; 2026 Bitcoin Daily &middot; Founded by <a href="https://joshmolnar.com/" rel="noopener">Josh Molnar</a></div>
+      <div><a href="/cycle/">Cycle</a> &middot; <a href="/charts/">Charts</a> &middot; <a href="/blog/">Blog</a> &middot; <a href="https://bitcoindaily.vip" rel="noopener">Community</a> &middot; <a href="mailto:info@bitcoin-daily.com">info@bitcoin-daily.com</a></div>
+    </div>
+  </footer>
+</body>
+</html>
