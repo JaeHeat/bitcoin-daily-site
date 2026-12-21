@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bitcoin Implied Volatility: How Far Can BTC Move Today? | Bitcoin Daily</title>
+  <meta name="description" content="Bitcoin implied volatility is the market's own forecast of how far price moves today. I checked it against 1,900 days. Here is how often it was right." />
+  <link rel="canonical" href="https://bitcoin-daily.com/blog/bitcoin-implied-volatility-explained.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Bitcoin Implied Volatility: How Far Can BTC Move Today?" />
+  <meta property="og:description" content="Every morning the market publishes how far it thinks Bitcoin will move today. I checked that forecast against 1,900 days. The misses are the part that matters." />
+  <meta property="og:url" content="https://bitcoin-daily.com/blog/bitcoin-implied-volatility-explained.html" />
+  <meta property="og:image" content="https://bitcoin-daily.com/assets/blog/bitcoin-implied-volatility-explained.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Bitcoin Implied Volatility: How Far Can BTC Move Today?" />
+  <meta name="twitter:description" content="Every morning the market publishes how far it thinks Bitcoin will move today. I checked that forecast against 1,900 days. The misses are the part that matters." />
+  <meta name="twitter:image" content="https://bitcoin-daily.com/assets/blog/bitcoin-implied-volatility-explained.png" />
+  <link rel="stylesheet" href="/styles.css?v=2" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Bitcoin Implied Volatility: How Far Can BTC Move Today?",
+    "image": "https://bitcoin-daily.com/assets/blog/bitcoin-implied-volatility-explained.png",
+    "description": "Bitcoin implied volatility is the market's own forecast of how far price moves today. I checked it against 1,900 days. Here is how often it was right.",
+    "datePublished": "2026-12-21",
+    "dateModified": "2026-12-21",
+    "mainEntityOfPage": "https://bitcoin-daily.com/blog/bitcoin-implied-volatility-explained.html",
+    "author": { "@type": "Person", "@id": "https://joshmolnar.com/#person", "name": "Josh Molnar", "url": "https://joshmolnar.com/" },
+    "publisher": { "@id": "https://bitcoin-daily.com/#organization" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Bitcoin implied volatility?", "acceptedAnswer": {"@type": "Answer", "text": "It is the market's own forecast of how far Bitcoin's price will move, worked out from what traders are paying for options. Expensive options mean big swings are expected, and cheap options mean a quiet market is expected."}}, {"@type": "Question", "name": "What is the Bitcoin volatility index (DVOL)?", "acceptedAnswer": {"@type": "Answer", "text": "DVOL is an index from the options exchange Deribit, launched in March 2021. It boils the Bitcoin options market down to one number that shows how much movement traders expect over the next 30 days."}}, {"@type": "Question", "name": "How do you turn implied volatility into a daily move?", "acceptedAnswer": {"@type": "Answer", "text": "Divide the index reading by about 19. A reading of 68 works out to about 3.6% a day, which is roughly $1,600 with Bitcoin near $45,100."}}, {"@type": "Question", "name": "Is Bitcoin implied volatility accurate?", "acceptedAnswer": {"@type": "Answer", "text": "From March 2021 through early June 2026, Bitcoin closed inside the expected daily range about 8 days out of 10. About 1 day in 25 it moved more than double the forecast, and about 1 day in 100 more than triple."}}, {"@type": "Question", "name": "Does implied volatility tell you if Bitcoin will go up or down?", "acceptedAnswer": {"@type": "Answer", "text": "No. It only measures the expected size of the move, never the direction. It is useful for checking your stop distance, trade size and target, not for predicting price."}}]}
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a646682a2f904c8b90a2f706d30c760f"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+  <header class="site">
+    <div class="wrap nav">
+      <a class="brand" href="/">Bitcoin <span>Daily</span></a>
+      <button class="menu-toggle" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">&#9776;</button>
+      <ul id="nav">
+        <li><a href="/cycle/">Cycle</a></li>
+        <li><a href="/charts/">Charts</a></li>
+        <li><a href="/blog/" class="active">Blog</a></li>
+        <li><a href="https://bitcoindaily.vip" rel="noopener">Community</a></li>
+        <li><a href="https://bitcoindaily.app" rel="noopener">Consulting</a></li>
+        <li><a href="https://joshmolnar.com/" rel="noopener">Founder</a></li>
+        <li><a class="cta" href="https://bitcoindaily.vip" rel="noopener">Join the Community</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="block" style="border-bottom:none">
+      <div class="wrap">
+        <article class="post">
+          <h1>Bitcoin Implied Volatility: How Far Can BTC Move Today?</h1>
+          <div class="meta">By <a href="https://joshmolnar.com/" rel="noopener">Josh Molnar</a> &middot; December 2026 &middot; 5 min read</div>
+
+          <figure class="post-hero">
+            <img src="/assets/blog/bitcoin-implied-volatility-explained.png" alt="Bitcoin daily price chart from December 21, 2026 with price near $45,100, the day Bitcoin implied volatility pointed to a move of about $1,600 in either direction" />
+          </figure>
+<p>Every morning, the market publishes its own guess for how far Bitcoin will move today. It is free. It updates all day. Almost nobody who trades Bitcoin ever looks at it.</p>
+
+<p>That guess is called <strong>Bitcoin implied volatility</strong>. This morning it says Bitcoin should move about $1,600 in either direction by tomorrow. I wanted to know if that number is worth trusting, so I checked it against 1,900 days of real prices. It was right far more often than I expected. The days it was wrong are the ones that should change how you trade.</p>
+
+<h2>What Bitcoin implied volatility actually means</h2>
+
+<p>Start with insurance. If you live where storms are common, home insurance costs more. The price of the insurance tells you how much trouble the insurer expects.</p>
+
+<p>Bitcoin has its own insurance market. The contracts are called options. An option pays out if price moves far enough, so when traders expect big swings, options get expensive. When they expect a quiet week, options get cheap.</p>
+
+<p>Read those prices backward and you get a forecast. That forecast is implied volatility. It is not one person&rsquo;s opinion. It is what thousands of traders are paying real money for right now.</p>
+
+<p>The most watched version is an index called DVOL. It comes from Deribit, the biggest Bitcoin options exchange, which launched it in March 2021. It looks 30 days ahead and boils the whole options market down to one number.</p>
+
+<h2>How to turn implied volatility into a daily move</h2>
+
+<p>The index is quoted as a yearly number, which is useless for a trader who cares about today. The fix is one step of math.</p>
+
+<p>Divide the number by about 19. What comes out is the size of a normal day, as a percent.</p>
+
+<p>Here is today. The index reads 68. Divide by 19 and you get about 3.6%. With Bitcoin near $45,100, that is roughly $1,600. So the market&rsquo;s own forecast is that Bitcoin ends the next day somewhere between about $43,500 and $46,700.</p>
+
+<p>Notice what it does not say. It does not say up or down. Implied volatility only measures size. It tells you how big the wave is, never which way it breaks.</p>
+
+<h2>I checked the forecast against 1,900 days</h2>
+
+<p>A forecast is only worth something if it holds up. So I took the index reading for every day from March 2021 through early June 2026, turned it into a daily range, and checked where Bitcoin actually closed the next day.</p>
+
+<ul>
+<li><strong>About 8 days out of 10,</strong> Bitcoin closed inside the range the market expected.</li>
+<li><strong>About 1 day in 25,</strong> it moved more than double the forecast.</li>
+<li><strong>About 1 day in 100,</strong> it moved more than triple. That is fewer than 20 days in over five years.</li>
+</ul>
+
+<p>Two things stand out. First, the market leans cautious. On a typical day Bitcoin moved less than the forecast said it could. People overpay for insurance, the same way they do on their homes.</p>
+
+<p>Second, when the forecast misses, it misses big. Double today&rsquo;s number is a $3,200 day. Triple is close to $4,800. Those days are rare, and they are the ones that end accounts. I went through the worst of them in <a href="/blog/bitcoin-biggest-one-day-drop.html">Bitcoin&rsquo;s biggest one-day drops</a>.</p>
+
+<p>One honest limit. I measured from one daily close to the next. During the day, price pokes further than where it finishes. So the real swings you have to sit through are a bit bigger than this number, not smaller.</p>
+
+<h2>How I use Bitcoin implied volatility before a trade</h2>
+
+<p>I do not use it to predict anything. I use it as a ruler.</p>
+
+<ol>
+<li><strong>It checks my stop.</strong> If the market expects $1,600 swings and my stop sits $300 away, I am not wrong when it gets hit. I am just standing inside the normal noise. The full method is in <a href="/blog/how-to-set-a-stop-loss-crypto.html">how to set a stop loss in crypto</a>.</li>
+<li><strong>It sets my size.</strong> A wider stop does not mean a bigger loss. It means a smaller trade. I risk 1% of my account on a trade, so when the expected move grows, the trade shrinks to match. The steps are in <a href="/blog/position-sizing-crypto.html">position sizing in crypto</a>.</li>
+<li><strong>It checks my target.</strong> If I need a $4,000 move by tonight and the market is pricing $1,600, I am betting on one of those 1 in 25 days. Sometimes that is fine. I just want to know that before I click.</li>
+</ol>
+
+<p>The number also moves a lot over time. In my data it has been as low as 32 and as high as 156. That is the gap between a normal day of under 2% and a normal day of about 8%. A stop that made sense in a sleepy market is far too tight in a wild one. A trader using the same dollar stop in both is taking two completely different trades.</p>
+
+<p>Right now is a good example. Over the last 30 days, Bitcoin&rsquo;s real swings have been running bigger than what the options market is pricing today. The forecast is not a ceiling. It is a starting point.</p>
+
+<p>You can see how big the swings have been running on the <a href="/charts/volatility/">live Bitcoin volatility chart</a>.</p>
+
+<h2>The takeaway</h2>
+
+<p>Bitcoin implied volatility is the closest thing the market has to a weather report. It will not tell you where price is going. It tells you how rough the water is, and it has been right about 8 days out of 10. Build your stop and your size for the normal day. Keep the trade small enough to survive the 1 in 100.</p>
+          <h2>Common questions</h2>
+          <h3>What is Bitcoin implied volatility?</h3>
+          <p>It is the market's own forecast of how far Bitcoin's price will move, worked out from what traders are paying for options. Expensive options mean big swings are expected, and cheap options mean a quiet market is expected.</p>
+          <h3>What is the Bitcoin volatility index (DVOL)?</h3>
+          <p>DVOL is an index from the options exchange Deribit, launched in March 2021. It boils the Bitcoin options market down to one number that shows how much movement traders expect over the next 30 days.</p>
+          <h3>How do you turn implied volatility into a daily move?</h3>
+          <p>Divide the index reading by about 19. A reading of 68 works out to about 3.6% a day, which is roughly $1,600 with Bitcoin near $45,100.</p>
+          <h3>Is Bitcoin implied volatility accurate?</h3>
+          <p>From March 2021 through early June 2026, Bitcoin closed inside the expected daily range about 8 days out of 10. About 1 day in 25 it moved more than double the forecast, and about 1 day in 100 more than triple.</p>
+          <h3>Does implied volatility tell you if Bitcoin will go up or down?</h3>
+          <p>No. It only measures the expected size of the move, never the direction. It is useful for checking your stop distance, trade size and target, not for predicting price.</p>
+          <h2>Keep reading</h2>
+          <ul>
+            <li><a href="/blog/how-to-set-a-stop-loss-crypto.html">How to Set a Stop Loss in Crypto (And Why Most Traders Get It Wrong)</a></li>
+            <li><a href="/blog/position-sizing-crypto.html">Position Sizing in Crypto: The 1% Rule That Protects Your Account</a></li>
+          </ul>
+          <p>We break down the market like this every day, free on <a href="https://www.instagram.com/bitcoin.daily/" rel="noopener">Instagram</a> and <a href="https://www.youtube.com/@BitcoinDailyTV" rel="noopener">YouTube</a>, and in depth inside the <a href="https://bitcoindaily.vip" rel="noopener">community</a>.</p>
+          <p><em>Education, not financial advice. Trading involves real risk.</em></p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap row">
+      <div>&copy; 2026 Bitcoin Daily &middot; Founded by <a href="https://joshmolnar.com/" rel="noopener">Josh Molnar</a></div>
+      <div><a href="/cycle/">Cycle</a> &middot; <a href="/charts/">Charts</a> &middot; <a href="/blog/">Blog</a> &middot; <a href="https://bitcoindaily.vip" rel="noopener">Community</a> &middot; <a href="mailto:info@bitcoin-daily.com">info@bitcoin-daily.com</a></div>
+    </div>
+  </footer>
+</body>
+</html>
