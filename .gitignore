@@ -2,3 +2,11 @@
 Thumbs.db
 *.zip
 !guides/files/bitcoin-hashrate-study-data.zip
+
+# Membership originals are packaged privately.
+/guides/*/index.html
+/guides/files/
+*.pdf
+*.zip
+/member/
+/runtime/
