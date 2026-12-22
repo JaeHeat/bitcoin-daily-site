@@ -74,3 +74,6 @@ for(const f of files){
 }
 save('runtime/routes.txt',files.join('\0'))
 console.log('Packaged membership, scheduled sync and',files.length,'tracked content files')
+
+if(existsSync('functions/coaching-recovery.mjs'))throw Error('Recovery function collision')
+copyFileSync('coaching-recovery.mjs','functions/coaching-recovery.mjs')
