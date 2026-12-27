@@ -226,7 +226,7 @@
       ['Cycle clock', cur.clock+'d', 'since the Apr 2024 halving'],
       ['Spring (power-law z)', (cur.spring>=0?'+':'−')+Math.abs(cur.spring).toFixed(2), cur.spring<0?'below the time-trend':'above the time-trend'],
       ['Bitcoin price', fmtUSD(cur.price), 'as of '+fmtDate(D.as_of)],
-      ['Bottom window', p.bottom_2026.days_to_window_open>0?('opens in '+p.bottom_2026.days_to_window_open+'d'):'open now', rangeText(p.bottom_2026.window[0],p.bottom_2026.window[1])],
+      ['Bottom window', p.bottom_2026.days_to_window_open>0?('opens in '+p.bottom_2026.days_to_window_open+'d'):(D.as_of>p.bottom_2026.window[1]?'closed':'open now'), rangeText(p.bottom_2026.window[0],p.bottom_2026.window[1])],
     ];
     document.getElementById('cards').innerHTML=cards.map(c=>'<div class="ct-stat"><div class="l">'+c[0]+'</div><div class="n">'+c[1]+'</div><div class="s">'+c[2]+'</div></div>').join('');
 
