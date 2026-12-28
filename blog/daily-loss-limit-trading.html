@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Daily Loss Limit in Trading (The Rule That Saves Accounts) | Bitcoin Daily</title>
+  <meta name="description" content="What a daily loss limit in trading is, how to set one, and the losing-streak math that shows why even a 70% strategy needs it." />
+  <link rel="canonical" href="https://bitcoin-daily.com/blog/daily-loss-limit-trading.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Daily Loss Limit in Trading (The Rule That Saves Accounts)" />
+  <meta property="og:description" content="Accounts don't die on one bad trade. They die on one bad day. Here is the rule that stops it." />
+  <meta property="og:url" content="https://bitcoin-daily.com/blog/daily-loss-limit-trading.html" />
+  <meta property="og:image" content="https://bitcoin-daily.com/assets/blog/daily-loss-limit-trading.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Daily Loss Limit in Trading (The Rule That Saves Accounts)" />
+  <meta name="twitter:description" content="Accounts don't die on one bad trade. They die on one bad day. Here is the rule that stops it." />
+  <meta name="twitter:image" content="https://bitcoin-daily.com/assets/blog/daily-loss-limit-trading.jpg" />
+  <link rel="stylesheet" href="/styles.css?v=2" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Daily Loss Limit in Trading (The Rule That Saves Accounts)",
+    "image": "https://bitcoin-daily.com/assets/blog/daily-loss-limit-trading.jpg",
+    "description": "What a daily loss limit in trading is, how to set one, and the losing-streak math that shows why even a 70% strategy needs it.",
+    "datePublished": "2026-12-28",
+    "dateModified": "2026-12-28",
+    "mainEntityOfPage": "https://bitcoin-daily.com/blog/daily-loss-limit-trading.html",
+    "author": { "@type": "Person", "@id": "https://joshmolnar.com/#person", "name": "Josh Molnar", "url": "https://joshmolnar.com/" },
+    "publisher": { "@id": "https://bitcoin-daily.com/#organization" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a daily loss limit in trading?", "acceptedAnswer": {"@type": "Answer", "text": "It is a number you set before the session starts. If your account falls by that much in one day, you stop trading until tomorrow."}}, {"@type": "Question", "name": "What is a good daily loss limit?", "acceptedAnswer": {"@type": "Answer", "text": "Many traders use 2% to 3% of the account, or stop after three losses in a row. Pick a number you could hit a few times a month without it being a disaster."}}, {"@type": "Question", "name": "Should I stop trading after 3 losses in a row?", "acceptedAnswer": {"@type": "Answer", "text": "For many traders, yes. It is an easy rule to follow, and at 1% risk per trade it keeps a bad day near a 3% loss."}}, {"@type": "Question", "name": "Do prop firms have daily loss limits?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Firms like Topstep build a daily loss limit into their accounts, and hitting it ends your trading for that day."}}]}
+  </script>
+  <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a646682a2f904c8b90a2f706d30c760f"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+  <header class="site">
+    <div class="wrap nav">
+      <a class="brand" href="/">Bitcoin <span>Daily</span></a>
+      <button class="menu-toggle" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">&#9776;</button>
+      <ul id="nav">
+        <li><a href="/cycle/">Cycle</a></li>
+        <li><a href="/charts/">Charts</a></li>
+        <li><a href="/blog/" class="active">Blog</a></li>
+        <li><a href="https://bitcoindaily.vip" rel="noopener">Community</a></li>
+        <li><a href="https://bitcoindaily.app" rel="noopener">Consulting</a></li>
+        <li><a href="https://joshmolnar.com/" rel="noopener">Founder</a></li>
+        <li><a class="cta" href="https://bitcoindaily.vip" rel="noopener">Join the Community</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="block" style="border-bottom:none">
+      <div class="wrap">
+        <article class="post">
+          <h1>Daily Loss Limit in Trading (The Rule That Saves Accounts)</h1>
+          <div class="meta">By <a href="https://joshmolnar.com/" rel="noopener">Josh Molnar</a> &middot; December 2026 &middot; 5 min read</div>
+
+          <figure class="post-hero">
+            <img src="/assets/blog/daily-loss-limit-trading.jpg" alt="Bitcoin Daily risk card for a guide on setting a daily loss limit in trading" />
+          </figure>
+<p>Most trading accounts are not destroyed by one bad trade. They are destroyed by one bad day. The first loss stings, the second one makes you angry, and by the fifth trade you are not following a plan anymore. You are trying to win the morning back. A daily loss limit is the rule that ends that day before it ends your account.</p>
+<p>I trade with a hard daily loss limit, and it is one of the few rules I have never deleted. Here is what it is, how to set one, and the math that shows why you need it even if you are a good trader.</p>
+
+<h2>What a daily loss limit is</h2>
+<p>A daily loss limit is a number you pick before the session starts. If your account falls by that much in one day, you stop trading until tomorrow. No exceptions, no &lsquo;one more trade,&rsquo; no switching to a different coin to make it back.</p>
+<p>It sounds too simple to matter. But professional trading firms take it seriously enough to build it into their accounts. Prop firms like Topstep put a daily loss limit on their accounts, and hitting it ends your trading for that day. They do it because one unchecked day can undo weeks of good trading.</p>
+
+<h2>Why good traders still need a daily loss limit</h2>
+<p>Here is the part people skip. Losing streaks are not a sign that something is broken. They are guaranteed.</p>
+<p>Picture a strategy that wins half the time, basically a coin flip. Over 100 trades, the chance you hit at least one run of five losses in a row is about 4 in 5. That is not a maybe. That is nearly certain.</p>
+<p>Now make the strategy much better. Say it wins 70% of the time, which is a strong number. Over 200 trades you still have more than a 1 in 4 chance of five straight losses. A great strategy does not protect you from bad days. It just makes them rarer.</p>
+<p>If you want to see how long streaks really get, I broke it down in <a href="/blog/losing-streak-in-trading.html">how many losses in a row is normal</a>. The short version is that the streak is coming. The only question is how much it costs you when it arrives.</p>
+
+<h2>How a daily loss limit and your risk per trade work together</h2>
+<p>A daily loss limit only works if each trade is small. I risk 1% of my account per trade. That means three losses in a row costs me about 3%. That is a bad day, but it is a day I can shrug off.</p>
+<p>Now run the same bad day for a trader risking 5% per trade. Three losses takes about 14% of the account. Ten losses across a rough week takes about 40%.</p>
+<p>And getting it back is harder than losing it. After a 40% loss you need a gain of about 67% just to get back to where you started. After a 10% loss you only need about 11%. Losses get more expensive to undo the deeper they go, which is why I wrote a whole piece on <a href="/blog/gain-needed-to-recover-from-a-loss.html">the gain needed to recover from a loss</a>.</p>
+<p>So the two rules stack. Small risk per trade keeps any single loss boring. The daily limit keeps any single day boring. Boring is the goal.</p>
+
+<h2>How to set your daily loss limit</h2>
+<p>There is no magic number, but there are a few good shapes. Pick one and write it down before the market opens, while you are calm and nothing has gone wrong yet.</p>
+<ul>
+<li><strong>A percent of the account.</strong> Many traders use 2% to 3% of the account. If you risk 1% per trade, that is two or three full losses.</li>
+<li><strong>A count of losses.</strong> Stop after three losing trades in a row, whatever the dollar amount. This one is easy to follow because you do not need a calculator in the middle of a bad session.</li>
+<li><strong>A fraction of your good days.</strong> If your average winning day makes 1%, a limit around half of that keeps one bad day from erasing two good ones.</li>
+</ul>
+<p>Whichever you pick, make it a number you would be fine hitting a few times a month. If hitting it would feel like a disaster, it is set too high.</p>
+
+<h2>The real reason a daily loss limit works</h2>
+<p>The math matters, but the limit is really protecting you from yourself. After a few losses, your brain stops judging trades on whether they are good setups. It starts judging them on whether they will fix the day. That is how a 3% day turns into a 15% day. It has a name, <a href="/blog/revenge-trading-crypto.html">revenge trading</a>, and I have done it. Almost everyone who has traded long enough has.</p>
+<p>The limit removes the decision. You are not asking yourself whether you are thinking clearly, because nobody can answer that honestly in the moment. You already decided this morning. Close the chart and go do something else.</p>
+<p>One more tip. If your trading platform has a built-in loss limit that blocks new orders, and many futures platforms do, turn it on. A rule you have to enforce yourself on your worst day is a rule that will eventually break.</p>
+
+<h2>You do not choose your bad days</h2>
+<p>You do not get to choose whether you have bad days. You only get to choose how big they are. Pick your daily loss limit tonight, write it down, and the next time the market tests it, let the rule win.</p>
+          <h2>Common questions</h2>
+          <h3>What is a daily loss limit in trading?</h3>
+          <p>It is a number you set before the session starts. If your account falls by that much in one day, you stop trading until tomorrow.</p>
+          <h3>What is a good daily loss limit?</h3>
+          <p>Many traders use 2% to 3% of the account, or stop after three losses in a row. Pick a number you could hit a few times a month without it being a disaster.</p>
+          <h3>Should I stop trading after 3 losses in a row?</h3>
+          <p>For many traders, yes. It is an easy rule to follow, and at 1% risk per trade it keeps a bad day near a 3% loss.</p>
+          <h3>Do prop firms have daily loss limits?</h3>
+          <p>Yes. Firms like Topstep build a daily loss limit into their accounts, and hitting it ends your trading for that day.</p>
+          <h2>Keep reading</h2>
+          <ul>
+            <li><a href="/blog/losing-streak-in-trading.html">Losing Streak in Trading: How Many Losses Is Normal?</a></li>
+            <li><a href="/blog/revenge-trading-crypto.html">Revenge Trading: The Math Behind Winning It Back</a></li>
+          </ul>
+          <p>We break down the market like this every day, free on <a href="https://www.instagram.com/bitcoin.daily/" rel="noopener">Instagram</a> and <a href="https://www.youtube.com/@BitcoinDailyTV" rel="noopener">YouTube</a>, and in depth inside the <a href="https://bitcoindaily.vip" rel="noopener">community</a>.</p>
+          <p><em>Education, not financial advice. Trading involves real risk.</em></p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap row">
+      <div>&copy; 2026 Bitcoin Daily &middot; Founded by <a href="https://joshmolnar.com/" rel="noopener">Josh Molnar</a></div>
+      <div><a href="/cycle/">Cycle</a> &middot; <a href="/charts/">Charts</a> &middot; <a href="/blog/">Blog</a> &middot; <a href="https://bitcoindaily.vip" rel="noopener">Community</a> &middot; <a href="mailto:info@bitcoin-daily.com">info@bitcoin-daily.com</a></div>
+    </div>
+  </footer>
+</body>
+</html>
